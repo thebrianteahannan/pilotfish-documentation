@@ -1,0 +1,19 @@
+# Large / regenerable WAR pipeline artifacts
+PilotFish WARs/
+war-pipeline/extract/
+war-pipeline/jars/
+war-pipeline/decompiled/
+war-pipeline/tools/cfr.jar
+
+# Local screenshot capture scratch
+screenshots/inbox/
+screenshots/processed/
+.DS_Store
+*.swp
+*~
+
+# Secrets / local env
+.env
+.env.*
+**/credentials*.json
+**/authorized_user*.json

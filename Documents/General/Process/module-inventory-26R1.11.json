@@ -1,0 +1,1918 @@
+{
+  "generated": "2026-07-24",
+  "source_war": "eip.war.hs.26R1.11",
+  "columns": [
+    "XCS",
+    "22R1.211",
+    "23R1.127",
+    "24R1.132",
+    "25R1.43",
+    "26R1.11"
+  ],
+  "docs_by_key": {
+    "Listener|Directory / File": {
+      "XCS": "Listeners/XCS/PilotFish-Directory-Listener-Reference.pdf",
+      "26R1.11": "Listeners/26R1.11/PilotFish-Directory-Listener-Reference-26R1.11.pdf"
+    },
+    "Processor|Execute Script": {
+      "23R1.127": "Processors/23R1.127/PilotFish-Execute-Script-Reference-23R1.127.pdf",
+      "26R1.11": "Processors/26R1.11/PilotFish-Execute-Script-Reference-26R1.11.pdf"
+    },
+    "Processor|Data Attribute Swapper": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Data-Attribute-Swapper-Reference-26R1.11.pdf"
+    },
+    "Processor|Process Orchestration": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Orchestration-Processor-Reference-26R1.11.pdf"
+    }
+  },
+  "modules": [
+    {
+      "kind": "Listener",
+      "type": "API XL",
+      "class": "HttpXmlListener",
+      "extends": "AbstractEvalXmlListener",
+      "fqcn": "com.pilotfish.eip.modules.httpxml.HttpXmlListener",
+      "description": "A listener that executes an API XL document at specific intervals."
+    },
+    {
+      "kind": "Listener",
+      "type": "AS2",
+      "class": "As2Listener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.as2.As2Listener",
+      "description": "Listen for AS2 messages received via HTTP Post at the specified URL"
+    },
+    {
+      "kind": "Listener",
+      "type": "AWS S3",
+      "class": "AwsS3Listener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.awss3.AwsS3Listener",
+      "description": ""
+    },
+    {
+      "kind": "Listener",
+      "type": "AWS SQS",
+      "class": "AwsSQSListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.aws.sqs.AwsSQSListener",
+      "description": "Polls the defined SQS queue and retrieves messages"
+    },
+    {
+      "kind": "Listener",
+      "type": "Database Polling (SQL)",
+      "class": "DatabaseSqlListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.db.DatabaseSqlListener",
+      "description": ""
+    },
+    {
+      "kind": "Listener",
+      "type": "Database Reporting",
+      "class": "ReportingStageListener",
+      "extends": "AbstractReportingStageListener",
+      "fqcn": "com.pilotfish.eip.modules.reporting.ReportingStageListener",
+      "description": ""
+    },
+    {
+      "kind": "Listener",
+      "type": "Database Table (SQL)",
+      "class": "DatabaseTableListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.db.DatabaseTableListener",
+      "description": ""
+    },
+    {
+      "kind": "Listener",
+      "type": "Database Table Insert Stage Listener",
+      "class": "DatabaseInsertStageListener",
+      "extends": "AbstractReportingStageListener",
+      "fqcn": "com.pilotfish.eip.modules.reporting.DatabaseInsertStageListener",
+      "description": "Inserts data into specific columns in a specific table according to configuration."
+    },
+    {
+      "kind": "Listener",
+      "type": "Directory / File",
+      "class": "DirectoryListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.file.DirectoryListener",
+      "description": "Monitors a specified directory for new files."
+    },
+    {
+      "kind": "Listener",
+      "type": "Directory ZIP",
+      "class": "DirectoryZIPListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.file.DirectoryZIPListener",
+      "description": "Periodically ZIPs up the oldest subdirectory of the specified directory path and processes it as a transaction stream."
+    },
+    {
+      "kind": "Listener",
+      "type": "Email (POP3/IMAP)",
+      "class": "EmailListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.email.EmailListener",
+      "description": "Monitors a specified POP3/IMAP account for new emails."
+    },
+    {
+      "kind": "Listener",
+      "type": "Execute Command Line",
+      "class": "ExecuteCommandLineListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.other.ExecuteCommandLineListener",
+      "description": "A listener that executes commands on the command line and passes the results along as a new transaction."
+    },
+    {
+      "kind": "Listener",
+      "type": "File Record Forking",
+      "class": "FileRecordForkingListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.file.forking.FileRecordForkingListener",
+      "description": "Reads records from files in a directory and forks them immediately. This allows for files to be split up before being loaded into the application."
+    },
+    {
+      "kind": "Listener",
+      "type": "FTP / SFTP",
+      "class": "FTPListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.file.ftp.FTPListener",
+      "description": "Monitors a specified directory on a remote FTP/SFTP/FTPS server for new files."
+    },
+    {
+      "kind": "Listener",
+      "type": "Generic Socket",
+      "class": "SocketListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.socket.SocketListener",
+      "description": "Listen with a socket via script (kind of custom communication protocol)"
+    },
+    {
+      "kind": "Listener",
+      "type": "Google Cloud Storage",
+      "class": "GoogleCloudStorageListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.googlecloud.GoogleCloudStorageListener",
+      "description": "A listener that retrieves data from Google Cloud Storage"
+    },
+    {
+      "kind": "Listener",
+      "type": "Hadoop HDFS",
+      "class": "HDFSListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.hadoop.HDFSListener",
+      "description": "A listener to pick up files from the Hadoop HDFS filesystem"
+    },
+    {
+      "kind": "Listener",
+      "type": "HL7 LLP",
+      "class": "HL7TCPListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.hl7.HL7TCPListener",
+      "description": "Monitors a specified TCP socket for HL7 messages"
+    },
+    {
+      "kind": "Listener",
+      "type": "HTTP Form File Post",
+      "class": "HttpPostAttachmentListener",
+      "extends": "HttpPostListener",
+      "fqcn": "com.pilotfish.eip.modules.http.HttpPostAttachmentListener",
+      "description": "Monitors a specified local HTTP path for POST requests with 'File' attachments."
+    },
+    {
+      "kind": "Listener",
+      "type": "HTTP Form/POST",
+      "class": "HttpFormListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.http.HttpFormListener",
+      "description": "Listens for HTTP POST form requests"
+    },
+    {
+      "kind": "Listener",
+      "type": "HTTP Generic Post",
+      "class": "HttpGenericPostListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.http.HttpGenericPostListener",
+      "description": "Monitors a specified local HTTP path for POST requests, and handles them according to their message type."
+    },
+    {
+      "kind": "Listener",
+      "type": "HTTP Get",
+      "class": "HttpGetListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.http.HttpGetListener",
+      "description": "Sends HTTP GET request to an user-provided URL and returns the HTTP response of that query as a transaction."
+    },
+    {
+      "kind": "Listener",
+      "type": "HTTP Post",
+      "class": "HttpPostListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.http.HttpPostListener",
+      "description": "Monitors a specified local HTTP path for POST requests."
+    },
+    {
+      "kind": "Listener",
+      "type": "Kafka",
+      "class": "KafkaListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.kafka.KafkaListener",
+      "description": "Starts transactions from messages consumed from a Kafka server"
+    },
+    {
+      "kind": "Listener",
+      "type": "LDAP Search",
+      "class": "LDAPSearchListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.ldap.LDAPSearchListener",
+      "description": ""
+    },
+    {
+      "kind": "Listener",
+      "type": "Legacy - JMS",
+      "class": "JMSListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.JMSListener",
+      "description": "Receives data from a specified JMS queue or topic."
+    },
+    {
+      "kind": "Listener",
+      "type": "Legacy - WebSphere MQ Series Listener",
+      "class": "MQListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.MQListener",
+      "description": "Listens to an WebSphere MQ Series Queue for any incoming messages."
+    },
+    {
+      "kind": "Listener",
+      "type": "MongoDB",
+      "class": "MongoDbListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.db.mongo.MongoDbListener",
+      "description": ""
+    },
+    {
+      "kind": "Listener",
+      "type": "MQTT",
+      "class": "MQTTListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.messaging.MQTTListener",
+      "description": "Listens for MQ messages using the MQTT protocol"
+    },
+    {
+      "kind": "Listener",
+      "type": "MSMQ Listener",
+      "class": "MSMQListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.MSMQListener",
+      "description": "Listens to an MSMQ queue for incoming messages. (Microsoft Windows Support Only)"
+    },
+    {
+      "kind": "Listener",
+      "type": "Null (Empty/Trigger)",
+      "class": "NullListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.internal.NullListener",
+      "description": "Creates empty transactions for triggering purposes on a specified interval."
+    },
+    {
+      "kind": "Listener",
+      "type": "Partial File Listener",
+      "class": "PartialFileListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.file.PartialFileListener",
+      "description": ""
+    },
+    {
+      "kind": "Listener",
+      "type": "Process Orchestration",
+      "class": "OrchestrationListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.internal.OrchestrationListener",
+      "description": "Responds to Process Orchestration events created by other modules, such as the Orchestration Transport, and determines whether a new event should be fired."
+    },
+    {
+      "kind": "Listener",
+      "type": "Programmable (Trigger)",
+      "class": "TriggerableListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.core.TriggerableListener",
+      "description": "Programmatically invokable via static methods of the com.pilotfish.eip.modules.core.TriggerableListener class."
+    },
+    {
+      "kind": "Listener",
+      "type": "RabbitMQ",
+      "class": "RabbitMQListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.messaging.rabbitmq.RabbitMQListener",
+      "description": "Listens to RabbitMQ Queue for incoming messages."
+    },
+    {
+      "kind": "Listener",
+      "type": "Redis",
+      "class": "RedisXmlListener",
+      "extends": "AbstractEvalXmlListener",
+      "fqcn": "com.pilotfish.eip.modules.redis.RedisXmlListener",
+      "description": "Parse the Redis XML and execute the commands against a Redis system."
+    },
+    {
+      "kind": "Listener",
+      "type": "RESTful Web Service",
+      "class": "RESTfulWebServiceListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.http.rest.RESTfulWebServiceListener",
+      "description": "Monitors a specified local HTTP path for RESTful requests."
+    },
+    {
+      "kind": "Listener",
+      "type": "Saturation",
+      "class": "LowSaturationListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.internal.LowSaturationListener",
+      "description": "Saturates the EIP with transactions, chosen randomly from the specified source directory."
+    },
+    {
+      "kind": "Listener",
+      "type": "Serial",
+      "class": "SerialPortListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.serialcomm.SerialPortListener",
+      "description": "Listens for data via specified serial device"
+    },
+    {
+      "kind": "Listener",
+      "type": "SMTP Server",
+      "class": "SmtpListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.smtp.SmtpListener",
+      "description": "Accepts SMTP messages as new Transactions"
+    },
+    {
+      "kind": "Listener",
+      "type": "SOAP Web Service",
+      "class": "SoapHttpPostListener",
+      "extends": "HttpPostListener",
+      "fqcn": "com.pilotfish.eip.modules.http.SoapHttpPostListener",
+      "description": "Monitors a specified local HTTP path for POST requests with SOAP wrappers."
+    },
+    {
+      "kind": "Listener",
+      "type": "Socrata Open Data",
+      "class": "SodaListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.soda.SodaListener",
+      "description": "Allows to query Socrata Open Data services with the custom SoQL queries. "
+    },
+    {
+      "kind": "Listener",
+      "type": "Splunk Search",
+      "class": "SplunkListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.splunk.SplunkListener",
+      "description": "Execute a search against a Splunk instance and start a transaction with the results"
+    },
+    {
+      "kind": "Listener",
+      "type": "Static Polling",
+      "class": "StaticPollingListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.file.StaticPollingListener",
+      "description": "Uses the same input to trigger a route at the specified interval"
+    },
+    {
+      "kind": "Listener",
+      "type": "Statistical Collection",
+      "class": "SaturationListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.other.SaturationListener",
+      "description": "Saturates the EIP with transactions, chosen randomly from the specified source directory, and evaluates statistics on their processing behavior."
+    },
+    {
+      "kind": "Listener",
+      "type": "Throttled CSV File",
+      "class": "CSVThrottledDirectoryListener",
+      "extends": "ThrottledDirectoryListener",
+      "fqcn": "com.pilotfish.eip.modules.file.throttling.CSVThrottledDirectoryListener",
+      "description": "CSV file throttling for pulling off lines from files"
+    },
+    {
+      "kind": "Listener",
+      "type": "Throttled EDI File",
+      "class": "EDIThrottledDirectoryListener",
+      "extends": "ThrottledDirectoryListener",
+      "fqcn": "com.pilotfish.eip.modules.file.throttling.EDIThrottledDirectoryListener",
+      "description": "EDI (X12) file throttling for pulling off transactions from files"
+    },
+    {
+      "kind": "Listener",
+      "type": "Throttled File",
+      "class": "ThrottledDirectoryListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.file.throttling.ThrottledDirectoryListener",
+      "description": "File / Directory Listener that can control throttling of throughput"
+    },
+    {
+      "kind": "Listener",
+      "type": "Transaction Event Listener",
+      "class": "TransactionEventListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.internal.TransactionEventListener",
+      "description": "Activates on transaction events"
+    },
+    {
+      "kind": "Listener",
+      "type": "UDP",
+      "class": "UDPListener",
+      "extends": "AbstractListener",
+      "fqcn": "com.pilotfish.eip.modules.socket.UDPListener",
+      "description": "Listens for UDP messages on a given port"
+    },
+    {
+      "kind": "Listener",
+      "type": "VistA RPC",
+      "class": "VistARPCXmlListener",
+      "extends": "AbstractEvalXmlListener",
+      "fqcn": "com.pilotfish.eip.modules.vistaxml.VistARPCXmlListener",
+      "description": "Parse the VistA RPC XML and execute the commands against a VistA RPC system."
+    },
+    {
+      "kind": "Processor",
+      "type": "AL3 Compression",
+      "class": "AL3CompressionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.al3.AL3CompressionProcessor",
+      "description": "Takes an AL3 file and compresses it using AL3's Repetitive Character Compression."
+    },
+    {
+      "kind": "Processor",
+      "type": "AL3 Decompression",
+      "class": "AL3DecompressionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.al3.AL3DecompressionProcessor",
+      "description": "Takes an AL3 file compressed using AL3's Repetitive Character Compression, decompress it so it can be read by the AL3 Transformer."
+    },
+    {
+      "kind": "Processor",
+      "type": "AL3 Delimiting",
+      "class": "AL3DelimitingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.al3.AL3DelimitingProcessor",
+      "description": "Take a fixed-width AL3 file that isn't line-delimited and add line delimiters so it can be more human-readable."
+    },
+    {
+      "kind": "Processor",
+      "type": "Ant Project Execution",
+      "class": "AntProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.AntProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "API XL",
+      "class": "HttpXmlProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.httpxml.HttpXmlProcessor",
+      "description": "Evaluates and executes API XL documents"
+    },
+    {
+      "kind": "Processor",
+      "type": "Attribute Assertion",
+      "class": "AttributeAssertionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.AttributeAssertionProcessor",
+      "description": "Ensures that specified transaction attributes have values."
+    },
+    {
+      "kind": "Processor",
+      "type": "Attribute Concatenation",
+      "class": "AttributeConcatenationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.AttributeConcatenationProcessor",
+      "description": "Concatenates transaction attribute values into an empty XCSData document"
+    },
+    {
+      "kind": "Processor",
+      "type": "Attribute Removal",
+      "class": "AttributeRemovalProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.AttributeRemovalProcessor",
+      "description": "Deletes attributes from the Transaction Stream"
+    },
+    {
+      "kind": "Processor",
+      "type": "Attributes to XML Content",
+      "class": "AttributesToXMLProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.AttributesToXMLProcessor",
+      "description": "Adds an <Attributes> tag to the transaction containing transaction attribute String values"
+    },
+    {
+      "kind": "Processor",
+      "type": "Authentication",
+      "class": "AuthenticationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.security.AuthenticationProcessor",
+      "description": "Performs authentication using authenticator against a environment settings file and fields from transaction data."
+    },
+    {
+      "kind": "Processor",
+      "type": "Automatic Character Encoding",
+      "class": "AutomaticEncodingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.AutomaticEncodingProcessor",
+      "description": "Converts an incoming data stream from an automatically determined encoding to UTF-8."
+    },
+    {
+      "kind": "Processor",
+      "type": "AWS Secret Retrieval",
+      "class": "AwsSecretRetrievalProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.aws.secrets.AwsSecretRetrievalProcessor",
+      "description": "Retrieves AWS Secrets and sets them as transaction attributes"
+    },
+    {
+      "kind": "Processor",
+      "type": "AWS STS Role Token Retrieval",
+      "class": "AwsSTSTokenRetrievalProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.aws.sts.AwsSTSTokenRetrievalProcessor",
+      "description": "Communicates with the AWS STS (Security Token Service) to assume a role and retrieve Token, Secret and Access keys associated with said role.  These are stored as transaction attributes."
+    },
+    {
+      "kind": "Processor",
+      "type": "AWS Textract",
+      "class": "AwsTextractProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.aws.textract.AwsTextractProcessor",
+      "description": "Uploads and analyzes text information from images using AWS Textract"
+    },
+    {
+      "kind": "Processor",
+      "type": "AWS Transcribe",
+      "class": "AwsTranscribeProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.aws.transcribe.AwsTranscribeProcessor",
+      "description": "Initiate Transcription Jobs on AWS Transcribe given an S3 Bucket Object for input and output"
+    },
+    {
+      "kind": "Processor",
+      "type": "Azure Blob Storage",
+      "class": "AzureBlobStorageProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.modules.azure.storage.AzureBlobStorageProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "Azure File Storage",
+      "class": "AzureFileStorageProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.modules.azure.storage.AzureFileStorageProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "Base64 (Input)",
+      "class": "Base64InputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.Base64InputProcessor",
+      "description": "Converts Base64 encoding into ASCII."
+    },
+    {
+      "kind": "Processor",
+      "type": "Base64 (Output)",
+      "class": "Base64OutputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.Base64OutputProcessor",
+      "description": "Converts ASCII to Base64 encoding."
+    },
+    {
+      "kind": "Processor",
+      "type": "Blank XML Into Data",
+      "class": "BlankXMLIntoDataProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.BlankXMLIntoDataProcessor",
+      "description": "Puts blank XML (<blank />) into the transaction data"
+    },
+    {
+      "kind": "Processor",
+      "type": "Byte Order Mark (BOM) Removal",
+      "class": "BOMRemovalProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.stream.BOMRemovalProcessor",
+      "description": "Removes leading Byte Order Mark (BOM) from message contents"
+    },
+    {
+      "kind": "Processor",
+      "type": "Call Route",
+      "class": "CallRouteProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.internal.CallRouteProcessor",
+      "description": "Invokes another route"
+    },
+    {
+      "kind": "Processor",
+      "type": "Character Encoding",
+      "class": "EncodingConversionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.EncodingConversionProcessor",
+      "description": "Converts an incoming data stream from a specified encoding type to UTF-8."
+    },
+    {
+      "kind": "Processor",
+      "type": "Command Line Data Escaping",
+      "class": "CommandLineEscapingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.CommandLineEscapingProcessor",
+      "description": "A processor that escapes the contents of the transaction data so it can be passed to a command line process via Standard In."
+    },
+    {
+      "kind": "Processor",
+      "type": "Command Line XML Generator",
+      "class": "CommandLineXmlGeneratorProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.CommandLineXmlGeneratorProcessor",
+      "description": "Generate the XML wrapper for executing a command on the command line via the Execute Command Line Transport. This XML will become the contents of the Transaction Data after this processor runs."
+    },
+    {
+      "kind": "Processor",
+      "type": "Compare to Reference XML File",
+      "class": "XMLDifferenceProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.XMLDifferenceProcessor",
+      "description": "Compares data with an external reference XML file and returns the missing and different nodes."
+    },
+    {
+      "kind": "Processor",
+      "type": "Compression (ZIP)",
+      "class": "ZipProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.archive.ZipProcessor",
+      "description": "Compresses whatever data is passed to it using the ZIP algorithm, and names the file in the compressed archive ."
+    },
+    {
+      "kind": "Processor",
+      "type": "Content Wrapping",
+      "class": "ContentWrappingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.ContentWrappingProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "Counter",
+      "class": "CounterProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.CounterProcessor",
+      "description": "Allows for manipulation of scoped counters. This will typically be used for thread-safe counting where you want to track counts gathered by multiple threads simultaneously."
+    },
+    {
+      "kind": "Processor",
+      "type": "Data Attribute Swapper",
+      "class": "SaveDataToAttributeProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.internal.SaveDataToAttributeProcessor",
+      "description": "Swaps the current transaction data into or out of an attribute"
+    },
+    {
+      "kind": "Processor",
+      "type": "Database (SQL)",
+      "class": "DatabaseSqlProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.db.DatabaseSqlProcessor",
+      "description": "Translates incoming xml data into SQL statements which are used to populate/update a specified database."
+    },
+    {
+      "kind": "Processor",
+      "type": "Database Metadata Listing",
+      "class": "DatabaseMetadataListingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.db.DatabaseMetadataListingProcessor",
+      "description": "Retrieves Database Table Metadata as XML"
+    },
+    {
+      "kind": "Processor",
+      "type": "Database Query Processor",
+      "class": "DatabaseQueryProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.db.DatabaseQueryProcessor",
+      "description": "Stores the first value retrieved by a database query into a transaction attribute"
+    },
+    {
+      "kind": "Processor",
+      "type": "Debug Processor",
+      "class": "DebugProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.DebugProcessor",
+      "description": "Outputs transaction debug XML to a specified folder"
+    },
+    {
+      "kind": "Processor",
+      "type": "Decompression (ZIP)",
+      "class": "UnzipProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.archive.UnzipProcessor",
+      "description": "Decompresses whatever data is passed to it using the ZIP algorithm. All files within the ZIP are concatenated into one."
+    },
+    {
+      "kind": "Processor",
+      "type": "DICOM Operation",
+      "class": "DICOMOperationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.dicom.DICOMOperationProcessor",
+      "description": "Executes DICOM DIMSE operations"
+    },
+    {
+      "kind": "Processor",
+      "type": "Directory Concatenation",
+      "class": "DirectoryConcatenationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.DirectoryConcatenationProcessor",
+      "description": "Polls a specified directory for a filename and concatenates it to the current transaction. Both - transaction and file - should be XML."
+    },
+    {
+      "kind": "Processor",
+      "type": "Directory Listing",
+      "class": "DirectoryListingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.DirectoryListingProcessor",
+      "description": "Lists a directories files as XML"
+    },
+    {
+      "kind": "Processor",
+      "type": "DOC Text Extractor",
+      "class": "DOCToTextProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.DOCToTextProcessor",
+      "description": "Converts an DOC stream to text"
+    },
+    {
+      "kind": "Processor",
+      "type": "Duplication Check",
+      "class": "DuplicationCheckProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.DuplicationCheckProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "EBCDIC (Input)",
+      "class": "EbcdicInputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.EbcdicInputProcessor",
+      "description": "Converts an incoming data stream from EBCDIC US (CP500) to ASCII."
+    },
+    {
+      "kind": "Processor",
+      "type": "EBCDIC (Output)",
+      "class": "EbcdicOutputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.EbcdicOutputProcessor",
+      "description": "Converts a data stream from ASCII to EBCDIC US (CP500)."
+    },
+    {
+      "kind": "Processor",
+      "type": "EDI 999 Generation",
+      "class": "Edi999GenerationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.edi.Edi999GenerationProcessor",
+      "description": "Generate EDI 999 XML document for current EDI XML Transaction and SNIP Validation Results"
+    },
+    {
+      "kind": "Processor",
+      "type": "EDI Identification",
+      "class": "EdiIdentificationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.edi.EdiIdentificationProcessor",
+      "description": "Creates transaction attributes for key segments for the provided EDI message"
+    },
+    {
+      "kind": "Processor",
+      "type": "EDI SNIP Validation",
+      "class": "EdiSNIPValidationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.edi.EdiSNIPValidationProcessor",
+      "description": "Performs Advanced SNIP validation on EDI XML."
+    },
+    {
+      "kind": "Processor",
+      "type": "EDI to Key Values",
+      "class": "EDIKeyValueProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.edi.EDIKeyValueProcessor",
+      "description": "Convert EDI txt file into key values"
+    },
+    {
+      "kind": "Processor",
+      "type": "EDI Validation",
+      "class": "EdiValidationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.edi.EdiValidationProcessor",
+      "description": "Performs basic structural validation on a raw EDI message."
+    },
+    {
+      "kind": "Processor",
+      "type": "eForms Filling Processor",
+      "class": "EFormsFillingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.imaging.EFormsFillingProcessor",
+      "description": "Fills an eForm with incoming XML data"
+    },
+    {
+      "kind": "Processor",
+      "type": "Email Operation",
+      "class": "EmailOperationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.email.EmailOperationProcessor",
+      "description": "Performs operations like move, mark read/unread, etc. on an email message"
+    },
+    {
+      "kind": "Processor",
+      "type": "End of Line Conversion",
+      "class": "EOLProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.EOLProcessor",
+      "description": "Converts end of line characters"
+    },
+    {
+      "kind": "Processor",
+      "type": "Excel Sheet Converter",
+      "class": "ExcelSheetProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.ExcelSheetProcessor",
+      "description": "Converts input data to a delimited file."
+    },
+    {
+      "kind": "Processor",
+      "type": "Exception Thrower",
+      "class": "ExceptionThrowerProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.ExceptionThrowerProcessor",
+      "description": "Throws an exception with specified message."
+    },
+    {
+      "kind": "Processor",
+      "type": "Execute Command Line",
+      "class": "ExecuteCommandProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.ExecuteCommandProcessor",
+      "description": "Executes a command on the OS command line."
+    },
+    {
+      "kind": "Processor",
+      "type": "Execute Script",
+      "class": "ExecuteScriptProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.graalvm.ExecuteScriptProcessor",
+      "description": "Runs a script written in an installed GraalVM language"
+    },
+    {
+      "kind": "Processor",
+      "type": "Execute XQuery",
+      "class": "XQueryProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.xquery.XQueryProcessor",
+      "description": "Runs a XQuery Script"
+    },
+    {
+      "kind": "Processor",
+      "type": "File Deletion",
+      "class": "FileDeletionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.FileDeletionProcessor",
+      "description": "Deletes a file or directory (and its contents)."
+    },
+    {
+      "kind": "Processor",
+      "type": "File Initialization Processor",
+      "class": "FileAppendingInitializationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.FileAppendingInitializationProcessor",
+      "description": "Creates a file with the current Transaction Data stream if it does not already exist, then replaces the current transaction stream with a specified transaction attribute"
+    },
+    {
+      "kind": "Processor",
+      "type": "File Operation",
+      "class": "FileOperationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.FileOperationProcessor",
+      "description": "Performs operations with file and folders in the local filesystem."
+    },
+    {
+      "kind": "Processor",
+      "type": "File Time Setter",
+      "class": "FileTimeSetterProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.FileTimeSetterProcessor",
+      "description": "Set the last modified time on a file"
+    },
+    {
+      "kind": "Processor",
+      "type": "File Writing",
+      "class": "FileWriteProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.FileWriteProcessor",
+      "description": "Copies the transaction contents to the specified file path"
+    },
+    {
+      "kind": "Processor",
+      "type": "FOP Processor",
+      "class": "XMLToPDFProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.imaging.XMLToPDFProcessor",
+      "description": "Processes FOP XML into various image formats"
+    },
+    {
+      "kind": "Processor",
+      "type": "GZIP Compression",
+      "class": "GZIPCompressionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.archive.GZIPCompressionProcessor",
+      "description": "Compresses data using the GZIP algorithm."
+    },
+    {
+      "kind": "Processor",
+      "type": "GZIP Decompression",
+      "class": "GZIPDecompressionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.archive.GZIPDecompressionProcessor",
+      "description": "Decompresses data using the GZIP algorithm."
+    },
+    {
+      "kind": "Processor",
+      "type": "Hex (Output)",
+      "class": "HexadecimalOutputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.serialcomm.HexadecimalOutputProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "HL7 Identification",
+      "class": "HL7IdentificationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.hl7.HL7IdentificationProcessor",
+      "description": "Scans HL7 MSH header segments and stores key values as transaction attributes"
+    },
+    {
+      "kind": "Processor",
+      "type": "HL7 Validation",
+      "class": "HL7ValidationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.hl7.HL7ValidationProcessor",
+      "description": "Validates a pipe-delimited HL7 message"
+    },
+    {
+      "kind": "Processor",
+      "type": "Http Response Headers",
+      "class": "AddHttpResponseHeadersProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.http.AddHttpResponseHeadersProcessor",
+      "description": "Adds headers to the stored headers attribute for HTTP response headers"
+    },
+    {
+      "kind": "Processor",
+      "type": "Http Response Status Code",
+      "class": "HttpResponseCodeProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.http.HttpResponseCodeProcessor",
+      "description": "Set the status code for the HTTP response in a transaction attribute that will be used by HTTP listeners when they receive the synchronous response."
+    },
+    {
+      "kind": "Processor",
+      "type": "HttpResponse to Stored Headers",
+      "class": "HttpResponseToStoredHeadersProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.http.HttpResponseToStoredHeadersProcessor",
+      "description": "Puts headers from an HttpResponse attribute into the Stored Headers attribute"
+    },
+    {
+      "kind": "Processor",
+      "type": "Jasper Reports",
+      "class": "JasperReportsProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.jasper.JasperReportsProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "Java Objects (Input)",
+      "class": "JavaObjectInputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.JavaObjectInputProcessor",
+      "description": "Converts serialized Java objects to XML data."
+    },
+    {
+      "kind": "Processor",
+      "type": "Java Objects (Output)",
+      "class": "JavaObjectOutputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.JavaObjectOutputProcessor",
+      "description": "Converts XML data to serialized Java objects."
+    },
+    {
+      "kind": "Processor",
+      "type": "JDBC Lookup Context Manager",
+      "class": "JDBCLookupContextProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.JDBCLookupContextProcessor",
+      "description": "Establishes a lookup context for JDBC-based tabular mappings"
+    },
+    {
+      "kind": "Processor",
+      "type": "JSON Formatting",
+      "class": "JSONFormattingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.json.JSONFormattingProcessor",
+      "description": "Converts JSON input into either collapsed or expanded output."
+    },
+    {
+      "kind": "Processor",
+      "type": "JSON Web Token Generator",
+      "class": "JWTGeneratorProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.oauth2.JWTGeneratorProcessor",
+      "description": "Generates JSON Web Tokens."
+    },
+    {
+      "kind": "Processor",
+      "type": "JSON Web Token Validation",
+      "class": "OAuth2JWTValidationProcessor",
+      "extends": "AbstractOAuth2TokenValidationProcessor",
+      "fqcn": "com.pilotfish.eip.modules.oauth2.OAuth2JWTValidationProcessor",
+      "description": "Validate JSON Web Tokens for authentication."
+    },
+    {
+      "kind": "Processor",
+      "type": "Listener Trigger",
+      "class": "ListenerTriggeringProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.internal.ListenerTriggeringProcessor",
+      "description": "Triggers a specified listener to either run once, begin listening, or listen for the given amount of time."
+    },
+    {
+      "kind": "Processor",
+      "type": "LLM XL",
+      "class": "LLMXLProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.llmxl.LLMXLProcessor",
+      "description": "Evaluates and executes LLM XL documents"
+    },
+    {
+      "kind": "Processor",
+      "type": "Log Message",
+      "class": "LogMessageProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.LogMessageProcessor",
+      "description": "Writes a log message to the eip.log file"
+    },
+    {
+      "kind": "Processor",
+      "type": "MD5 Hashing",
+      "class": "MD5HashingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.MD5HashingProcessor",
+      "description": "Generates a MD5 hash off of the incoming data, given a key."
+    },
+    {
+      "kind": "Processor",
+      "type": "MIME Attachments Input",
+      "class": "AttachmentInputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.email.AttachmentInputProcessor",
+      "description": "Parse a MIME multipart data stream and store attachments inside a TransactionAttachments object."
+    },
+    {
+      "kind": "Processor",
+      "type": "MIME Attachments Output",
+      "class": "AttachmentOutputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.email.AttachmentOutputProcessor",
+      "description": "Create a MIME multipart data stream from a transaction."
+    },
+    {
+      "kind": "Processor",
+      "type": "MIME Configured Input",
+      "class": "MimeInputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.email.MimeInputProcessor",
+      "description": "Parse a MIME multipart data stream with additional configuration"
+    },
+    {
+      "kind": "Processor",
+      "type": "MIME Configured Output",
+      "class": "MimeOutputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.email.MimeOutputProcessor",
+      "description": "Create a MIME multipart data stream from a transaction with additional configuration."
+    },
+    {
+      "kind": "Processor",
+      "type": "MTOM Input",
+      "class": "MTOMInputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.MTOMInputProcessor",
+      "description": "parses an MTOM message into text and a binary file - converts a SOAP request into an MTOM message and includes a binary file"
+    },
+    {
+      "kind": "Processor",
+      "type": "MTOM Output",
+      "class": "MTOMOutputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.MTOMOutputProcessor",
+      "description": "Converts a SOAP Request into an MTOM message and includes attachments"
+    },
+    {
+      "kind": "Processor",
+      "type": "Multipage TIFF to XML",
+      "class": "MultipageTIFFProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.imaging.MultipageTIFFProcessor",
+      "description": "Converts a binary TIFF stream into a Base64-encoded XML representation with a TIFFPage element for each page."
+    },
+    {
+      "kind": "Processor",
+      "type": "Namespace XML",
+      "class": "NamespaceOutputProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.NamespaceOutputProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "OGNL Joining Processor",
+      "class": "OGNLJoiningProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.OGNLJoiningProcessor",
+      "description": "Joins XML transactions together based on matching OGNL evaluations."
+    },
+    {
+      "kind": "Processor",
+      "type": "OpenAI",
+      "class": "OpenAIProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.openai.OpenAIProcessor",
+      "description": "Interacts with the OpenAI Service to send messages and returns a response"
+    },
+    {
+      "kind": "Processor",
+      "type": "Pause Transaction",
+      "class": "PauseProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.PauseProcessor",
+      "description": "Pauses execution of the current transaction."
+    },
+    {
+      "kind": "Processor",
+      "type": "PDF Filling",
+      "class": "FillPDFProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.pdf.FillPDFProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "PDF Flatten Processor",
+      "class": "PDFFlattenProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.pdf.PDFFlattenProcessor",
+      "description": "Flattens a PDF Document."
+    },
+    {
+      "kind": "Processor",
+      "type": "PDF Merge Processor",
+      "class": "PDFMergeProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.pdf.PDFMergeProcessor",
+      "description": "Merges multiple PDF files together into one PDF file."
+    },
+    {
+      "kind": "Processor",
+      "type": "PDF Text Extractor",
+      "class": "PDFToTextProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.imaging.PDFToTextProcessor",
+      "description": "Converts a binary PDF-encoded string to text"
+    },
+    {
+      "kind": "Processor",
+      "type": "PDF To XML",
+      "class": "PDFToXMLProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.pdf.PDFToXMLProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "Peek",
+      "class": "PeekProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.internal.PeekProcessor",
+      "description": "Populates a transaction attribute with a specified number of bytes, from the start of the transaction data stream, as a string."
+    },
+    {
+      "kind": "Processor",
+      "type": "PostgreSQL Copy",
+      "class": "PostgresCopyProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.postgresql.PostgresCopyProcessor",
+      "description": "Performs a CSV copy into PostgreSQL database table"
+    },
+    {
+      "kind": "Processor",
+      "type": "Process Orchestration",
+      "class": "OrchestrationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.internal.OrchestrationProcessor",
+      "description": "Marks a transaction as ready to participate as a component of a larger process orchestration in a given role."
+    },
+    {
+      "kind": "Processor",
+      "type": "Properties to Attributes",
+      "class": "PropertiesToAttributesProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.PropertiesToAttributesProcessor",
+      "description": "Reads a specified Java Properties file and creates Transaction Attributes accordingly"
+    },
+    {
+      "kind": "Processor",
+      "type": "RabbitMQ Response",
+      "class": "RabbitMQResponseCodeProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.messaging.rabbitmq.RabbitMQResponseCodeProcessor",
+      "description": "Set the response code type so that other RabbitMQ utilities know what response they're looking for."
+    },
+    {
+      "kind": "Processor",
+      "type": "Read/Write Attributes",
+      "class": "ReadWriteAttributeProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.ReadWriteAttributeProcessor",
+      "description": "Read or write the Transaction Attributes to a file, to persist them between transactions. NOTE: Only Serializable attribute types will be written."
+    },
+    {
+      "kind": "Processor",
+      "type": "Record Extension",
+      "class": "RecordExtenderProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.RecordExtenderProcessor",
+      "description": "Fills in expected record lengths for fixed-width, record-delimited flat files with distinct types."
+    },
+    {
+      "kind": "Processor",
+      "type": "RegEx Into Transaction Attribute",
+      "class": "RegExIntoTransactionAttributeProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.RegExIntoTransactionAttributeProcessor",
+      "description": "Runs a RegEx on incoming data and populates the matched text by group into the specified transaction attribute."
+    },
+    {
+      "kind": "Processor",
+      "type": "Regular Expression (RegEx)",
+      "class": "RegExProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.RegExProcessor",
+      "description": "Runs a set of regular expression (RegEx) replacements on incoming data."
+    },
+    {
+      "kind": "Processor",
+      "type": "RTF Text Extractor",
+      "class": "RTFToTextProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.RTFToTextProcessor",
+      "description": "Converts an RTF stream to text"
+    },
+    {
+      "kind": "Processor",
+      "type": "Schema Validation",
+      "class": "SchemaValidationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.SchemaValidationProcessor",
+      "description": "Validates transaction contents against a specified XSD schema"
+    },
+    {
+      "kind": "Processor",
+      "type": "SHA1 Hashing",
+      "class": "SHA1HashingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.SHA1HashingProcessor",
+      "description": "Generates an SHA1 Hash from the transaction data"
+    },
+    {
+      "kind": "Processor",
+      "type": "Skip SNIP Validation Rules",
+      "class": "SkipSNIPValidationResultProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.edi.SkipSNIPValidationResultProcessor",
+      "description": "Transform SNIP Validation results by removing results that matching Rule ID in skip rule file (UUID)."
+    },
+    {
+      "kind": "Processor",
+      "type": "SOAP Attachment",
+      "class": "SOAPAttachmentProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.http.SOAPAttachmentProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "SOAP MTOM Unwrap Processor",
+      "class": "SoapMTOMUnwrapProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.http.SoapMTOMUnwrapProcessor",
+      "description": "Unwraps the body message from SOAP envelope."
+    },
+    {
+      "kind": "Processor",
+      "type": "SOAP Unwrap",
+      "class": "SOAPUnwrapProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.http.SOAPUnwrapProcessor",
+      "description": "Unwraps incoming message from SOAP envelope."
+    },
+    {
+      "kind": "Processor",
+      "type": "SOAP Wrap",
+      "class": "SOAPWrapProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.http.SOAPWrapProcessor",
+      "description": "Wraps incoming XML to SOAP message."
+    },
+    {
+      "kind": "Processor",
+      "type": "Splunk Event Logging",
+      "class": "SplunkLogEventProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.splunk.SplunkLogEventProcessor",
+      "description": "Log an event to a Splunk instance via HTTP"
+    },
+    {
+      "kind": "Processor",
+      "type": "Static Attribute Map",
+      "class": "StaticAttributeMapProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.internal.StaticAttributeMapProcessor",
+      "description": "Stores attributes and retrieves them to and from a static map."
+    },
+    {
+      "kind": "Processor",
+      "type": "Static File",
+      "class": "StaticFileProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.StaticFileProcessor",
+      "description": "Replaces transaction data with content of the specified file."
+    },
+    {
+      "kind": "Processor",
+      "type": "Store Attribute",
+      "class": "StoreAttributeProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.StoreAttributeProcessor",
+      "description": "Stores an attribute into memory or gets an attribute from memory"
+    },
+    {
+      "kind": "Processor",
+      "type": "Stream Normalizer",
+      "class": "StreamNormalizerProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.stream.StreamNormalizerProcessor",
+      "description": "Performs character encoding normalization on a raw data stream."
+    },
+    {
+      "kind": "Processor",
+      "type": "Synchronous Response",
+      "class": "SynchronousResponseProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.SynchronousResponseProcessor",
+      "description": "Sends a synchronous response back to the listener instance in the route that triggered this transaction."
+    },
+    {
+      "kind": "Processor",
+      "type": "TAR Compression",
+      "class": "TARCompressionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.archive.TARCompressionProcessor",
+      "description": "Compresses data in a TAR file. Input is an XML file with XCSData root tag, and File tags for file content. File requires name and encoding attributes."
+    },
+    {
+      "kind": "Processor",
+      "type": "TAR Decompression",
+      "class": "TARDecompressionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.archive.TARDecompressionProcessor",
+      "description": "Decompresses data in a TAR file."
+    },
+    {
+      "kind": "Processor",
+      "type": "Text RegEx Processor",
+      "class": "TextRegExProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.TextRegExProcessor",
+      "description": "Runs a set of regular expression (RegEx) replacements on incoming data."
+    },
+    {
+      "kind": "Processor",
+      "type": "Throttling Response",
+      "class": "ThrottlingResponseProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.internal.ThrottlingResponseProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "Token Introspection Validation",
+      "class": "OAuth2TokenIntrospectionProcessor",
+      "extends": "AbstractOAuth2TokenValidationProcessor",
+      "fqcn": "com.pilotfish.eip.modules.oauth2.OAuth2TokenIntrospectionProcessor",
+      "description": "Validates an access token using Token Introspection, which calls an authorization server API to perform the validation."
+    },
+    {
+      "kind": "Processor",
+      "type": "Transaction Audit",
+      "class": "FileLoggingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.file.FileLoggingProcessor",
+      "description": ""
+    },
+    {
+      "kind": "Processor",
+      "type": "Transaction Data Population",
+      "class": "TransactionDataPopulationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.TransactionDataPopulationProcessor",
+      "description": "Overwrites the existing Transaction Data contents with the specified data"
+    },
+    {
+      "kind": "Processor",
+      "type": "Transaction Database Insertion",
+      "class": "DatabaseInsertionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.db.DatabaseInsertionProcessor",
+      "description": "Inserts the transaction contents into a database table and sets transaction attributes to generated keys values"
+    },
+    {
+      "kind": "Processor",
+      "type": "Transformation Service Processor",
+      "class": "TransformationServiceProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.imaging.TransformationServiceProcessor",
+      "description": "Processor to offload input handling and processing to cloud transformation service"
+    },
+    {
+      "kind": "Processor",
+      "type": "URL Decoder",
+      "class": "URLDecoderProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.URLDecoderProcessor",
+      "description": "Decodes URL-encoded content."
+    },
+    {
+      "kind": "Processor",
+      "type": "UTF16 Decoding",
+      "class": "UTF16DecodingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.UTF16DecodingProcessor",
+      "description": "Converts an incoming data stream from UTF-16 to ASCII."
+    },
+    {
+      "kind": "Processor",
+      "type": "Validation",
+      "class": "ValidationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.validation.ValidationProcessor",
+      "description": "Validates a data stream using defined Validation Model."
+    },
+    {
+      "kind": "Processor",
+      "type": "VistA RPC Processor",
+      "class": "VistaRpcProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.vista.VistaRpcProcessor",
+      "description": "Sends RPC messages to a VistA system and sets the transaction data from the response"
+    },
+    {
+      "kind": "Processor",
+      "type": "XML Formatting",
+      "class": "XMLFormattingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.XMLFormattingProcessor",
+      "description": "Format an XML output file for human readability, with line returns and indents as per XML specifications."
+    },
+    {
+      "kind": "Processor",
+      "type": "XML Normalization",
+      "class": "XMLNormalizationProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.XMLNormalizationProcessor",
+      "description": "Attempts to normalize a non-compliant XML document."
+    },
+    {
+      "kind": "Processor",
+      "type": "XML Wrap",
+      "class": "XMLWrapProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.XMLWrapProcessor",
+      "description": "Wraps incoming data to defined XML tags and CDATA if needed"
+    },
+    {
+      "kind": "Processor",
+      "type": "XPath (Un)Escaping",
+      "class": "XPathEscapingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.XPathEscapingProcessor",
+      "description": "Retrieves a node from an XPath expression and either converts all its child nodes into an escaped string or unescapes its text content into child nodes."
+    },
+    {
+      "kind": "Processor",
+      "type": "XPath Encoding",
+      "class": "XPathEncodingProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.XPathEncodingProcessor",
+      "description": "Encodes or decodes XPath expression contents"
+    },
+    {
+      "kind": "Processor",
+      "type": "XPath Evaluation",
+      "class": "XPathEvaluatorProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.XPathEvaluatorProcessor",
+      "description": "Populates transaction attributes with the evaluations of XPath expressions."
+    },
+    {
+      "kind": "Processor",
+      "type": "XPath Insertion",
+      "class": "XPathInsertionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.XPathInsertionProcessor",
+      "description": "Inserts transaction attributes as text nodes into specified XPath locations."
+    },
+    {
+      "kind": "Processor",
+      "type": "XPath Value Retrieval",
+      "class": "XPathValueProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.other.XPathValueProcessor",
+      "description": "Replaces transaction with a literal element value given an XPath expression (text-based)."
+    },
+    {
+      "kind": "Processor",
+      "type": "XSLT Transformation",
+      "class": "XSLTProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.transform.XSLTProcessor",
+      "description": "Executes an XSLT transformation against the current transaction content"
+    },
+    {
+      "kind": "Processor",
+      "type": "ZIP Archive Compression",
+      "class": "ZIPArchiveCompressionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.archive.ZIPArchiveCompressionProcessor",
+      "description": "Compresses data in a ZIP file. Input is an XML file with XCSData root tag, and File tags for file content. File requires name and encoding attributes."
+    },
+    {
+      "kind": "Processor",
+      "type": "ZIP Archive Decompression",
+      "class": "ZIPArchiveDecompressionProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.archive.ZIPArchiveDecompressionProcessor",
+      "description": "Decompresses data in a ZIP archive containing multiple files."
+    },
+    {
+      "kind": "Processor",
+      "type": "ZIP Decompress To Directory",
+      "class": "ZIPArchiveDecompressToDirProcessor",
+      "extends": "AbstractProcessor",
+      "fqcn": "com.pilotfish.eip.modules.archive.ZIPArchiveDecompressToDirProcessor",
+      "description": "Decompresses ZIP archive to a directory."
+    },
+    {
+      "kind": "Transport",
+      "type": "Ant",
+      "class": "AntTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.file.AntTransport",
+      "description": "Executes XML data as an Ant script."
+    },
+    {
+      "kind": "Transport",
+      "type": "API XL",
+      "class": "HttpXmlTransport",
+      "extends": "AbstractEvalXmlTransport",
+      "fqcn": "com.pilotfish.eip.modules.httpxml.HttpXmlTransport",
+      "description": "Evaluates and executes API XL documents"
+    },
+    {
+      "kind": "Transport",
+      "type": "AS2",
+      "class": "As2Transport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.as2.As2Transport",
+      "description": "Transport for sending AS2 messages"
+    },
+    {
+      "kind": "Transport",
+      "type": "AWS S3",
+      "class": "AwsS3Transport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.awss3.AwsS3Transport",
+      "description": "Saves data to the Amazon Simple Storage Service"
+    },
+    {
+      "kind": "Transport",
+      "type": "AWS SNS",
+      "class": "AwsSnsTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.aws.sns.AwsSnsTransport",
+      "description": "Sends events to an AWS SNS Topic"
+    },
+    {
+      "kind": "Transport",
+      "type": "AWS SQS",
+      "class": "AwsSQSTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.aws.sqs.AwsSQSTransport",
+      "description": "Pushes the transaction data to the designated SQS queue."
+    },
+    {
+      "kind": "Transport",
+      "type": "CLI Response",
+      "class": "CLIResponseTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.cli.CLIResponseTransport",
+      "description": "Sends a synchronous response back to the command line process that triggered this transaction."
+    },
+    {
+      "kind": "Transport",
+      "type": "Database (SQL)",
+      "class": "DatabaseSqlTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.db.DatabaseSqlTransport",
+      "description": ""
+    },
+    {
+      "kind": "Transport",
+      "type": "Database Table (SQL)",
+      "class": "DatabaseTableTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.db.DatabaseTableTransport",
+      "description": ""
+    },
+    {
+      "kind": "Transport",
+      "type": "Directory / File",
+      "class": "DirectoryTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.file.DirectoryTransport",
+      "description": ""
+    },
+    {
+      "kind": "Transport",
+      "type": "Email (SMTP)",
+      "class": "EmailTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.email.EmailTransport",
+      "description": ""
+    },
+    {
+      "kind": "Transport",
+      "type": "Execute Command Line",
+      "class": "ExecuteCommandLineTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.other.ExecuteCommandLineTransport",
+      "description": "Converts incoming XML message to command line and executes it."
+    },
+    {
+      "kind": "Transport",
+      "type": "FTP / SFTP",
+      "class": "FTPTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.file.ftp.FTPTransport",
+      "description": "Stores data as files in a specified directory on a remote FTP server."
+    },
+    {
+      "kind": "Transport",
+      "type": "Generic Socket",
+      "class": "SocketTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.socket.SocketTransport",
+      "description": "Communicate with a socket via script (kind of custom communication protocol) and connect to remote socket."
+    },
+    {
+      "kind": "Transport",
+      "type": "Google Cloud Storage",
+      "class": "GoogleCloudStorageTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.googlecloud.GoogleCloudStorageTransport",
+      "description": "Write files to Google Cloud Storage"
+    },
+    {
+      "kind": "Transport",
+      "type": "Hadoop HDFS",
+      "class": "HDFSTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.hadoop.HDFSTransport",
+      "description": "A transport for writing to the Hadoop HDFS Filesystem"
+    },
+    {
+      "kind": "Transport",
+      "type": "HL7 MLLP (Simple)",
+      "class": "HL7SimpleTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.hl7.HL7SimpleTransport",
+      "description": "Sends HL7 messages over simplified MLLP (no validation)"
+    },
+    {
+      "kind": "Transport",
+      "type": "HTTP Form Post",
+      "class": "HttpFormPostTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.http.HttpFormPostTransport",
+      "description": "Sends data to a specified remote server/URL via an HTTP form POST request."
+    },
+    {
+      "kind": "Transport",
+      "type": "HTTP Post",
+      "class": "HttpPostTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.http.HttpPostTransport",
+      "description": "Sends data to a specified remote server/URL via an HTTP POST request."
+    },
+    {
+      "kind": "Transport",
+      "type": "Kafka",
+      "class": "KafkaTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.kafka.KafkaTransport",
+      "description": "Sends data to a Kafka server"
+    },
+    {
+      "kind": "Transport",
+      "type": "LDAP",
+      "class": "LdapTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.ldap.LdapTransport",
+      "description": ""
+    },
+    {
+      "kind": "Transport",
+      "type": "Legacy - JMS",
+      "class": "JMSTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.JMSTransport",
+      "description": "Sends data to a specified JMS queue or topic."
+    },
+    {
+      "kind": "Transport",
+      "type": "Legacy - WebSphere MQ Series Transport",
+      "class": "MQTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.MQTransport",
+      "description": "Puts a message on an WebSphere MQ Series Queue."
+    },
+    {
+      "kind": "Transport",
+      "type": "Listener Trigger",
+      "class": "ListenerTriggeringTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.internal.ListenerTriggeringTransport",
+      "description": "Enables and/or disables a specified listener"
+    },
+    {
+      "kind": "Transport",
+      "type": "MongoDB",
+      "class": "MongoDbTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.db.mongo.MongoDbTransport",
+      "description": ""
+    },
+    {
+      "kind": "Transport",
+      "type": "MQTT",
+      "class": "MQTTTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.messaging.MQTTTransport",
+      "description": "Send messages to an MQTT topic"
+    },
+    {
+      "kind": "Transport",
+      "type": "MSMQ Transport",
+      "class": "MSMQTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.MSMQTransport",
+      "description": "Sends messages to an MSMQ queue. (Microsoft Windows Support Only)"
+    },
+    {
+      "kind": "Transport",
+      "type": "NULL Transport",
+      "class": "NullTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.other.NullTransport",
+      "description": "A NULL Transport that does nothing."
+    },
+    {
+      "kind": "Transport",
+      "type": "Ping / Fail",
+      "class": "PingTransport",
+      "extends": "EmailTransport",
+      "fqcn": "com.pilotfish.eip.modules.other.PingTransport",
+      "description": "Runs a background thread expecting updates on some interval which, if not received, generates a message."
+    },
+    {
+      "kind": "Transport",
+      "type": "Process Orchestration",
+      "class": "OrchestrationTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.internal.OrchestrationTransport",
+      "description": "Marks a transaction as ready to participate as a component of a larger process orchestration in a given role."
+    },
+    {
+      "kind": "Transport",
+      "type": "RabbitMQ",
+      "class": "RabbitMQTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.messaging.rabbitmq.RabbitMQTransport",
+      "description": "Publishes messages to a RabbitMQ exchange."
+    },
+    {
+      "kind": "Transport",
+      "type": "Redis",
+      "class": "RedisXmlTransport",
+      "extends": "AbstractEvalXmlTransport",
+      "fqcn": "com.pilotfish.eip.modules.redis.RedisXmlTransport",
+      "description": "Parse the Redis XML and execute the commands against a Redis system."
+    },
+    {
+      "kind": "Transport",
+      "type": "RESTful Web Service",
+      "class": "RESTfulWebServiceTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.http.rest.RESTfulWebServiceTransport",
+      "description": ""
+    },
+    {
+      "kind": "Transport",
+      "type": "Route to Route",
+      "class": "EIPTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.internal.EIPTransport",
+      "description": "Sends data to a specific programmatically-invoked listener."
+    },
+    {
+      "kind": "Transport",
+      "type": "SOAP Web Service",
+      "class": "SoapHttpPostTransport",
+      "extends": "HttpPostTransport",
+      "fqcn": "com.pilotfish.eip.modules.http.SoapHttpPostTransport",
+      "description": "Sends data to a specified remote SOAP web service."
+    },
+    {
+      "kind": "Transport",
+      "type": "Socrata Open Data",
+      "class": "SodaTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.soda.SodaTransport",
+      "description": "Allows to perform Upsert operation on the data of a remote Socrata resource"
+    },
+    {
+      "kind": "Transport",
+      "type": "Splunk Event Logging",
+      "class": "SplunkTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.splunk.SplunkTransport",
+      "description": "Post transaction data as an event to a running Splunk instance via HTTP"
+    },
+    {
+      "kind": "Transport",
+      "type": "Synchronous Response",
+      "class": "SynchronousResponseTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.internal.SynchronousResponseTransport",
+      "description": "Sends a synchronous response back to the listener instance in the route that triggered this transaction."
+    },
+    {
+      "kind": "Transport",
+      "type": "UDP",
+      "class": "UDPTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.socket.UDPTransport",
+      "description": "Sends transaction contents as a UDP packet"
+    },
+    {
+      "kind": "Transport",
+      "type": "VistA RPC",
+      "class": "VistARPCXmlTransport",
+      "extends": "AbstractEvalXmlTransport",
+      "fqcn": "com.pilotfish.eip.modules.vistaxml.VistARPCXmlTransport",
+      "description": "Parse the VistA RPC XML and execute the commands against a VistA RPC system."
+    },
+    {
+      "kind": "Transport",
+      "type": "VistA RPC",
+      "class": "VistaRPCTransport",
+      "extends": "AbstractTransport",
+      "fqcn": "com.pilotfish.eip.modules.vista.VistaRPCTransport",
+      "description": "Transforms an XML format into RPC messages to send to a VistA system and sets the transaction data from the response"
+    }
+  ]
+}

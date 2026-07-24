@@ -1,0 +1,25 @@
+---
+description: WAR-derived PilotFish module docs must be deep dives; store PDFs under Documents/
+alwaysApply: true
+---
+
+# PilotFish WAR documentation standard
+
+When documenting listeners, processors, or transports from eiPlatform WARs under `PilotFish WARs/` or `war-pipeline/`:
+
+1. Follow `war-pipeline/DEEP_DIVE_STANDARD.md`.
+2. **Every module PDF must open with an “At a glance (plain English)” page**: short non-technical summary, one overview diagram under `Documents/_shared/overview-images/`, a few bullets, then a page break before technical content.
+3. Do **not** ship catalog-only Markdown/PDFs as the primary doc. Catalog JSON is an intermediate artifact.
+4. Depth must match the Directory Listener deep-dive style (per-option nuances, inherited options, algorithms, quirks, recommendations).
+5. Store finished docs under:
+
+```text
+Documents/
+  General/{XCS|Process}/
+  Listeners/{XCS|<WARVERSION>}/
+  Processors/{XCS|<WARVERSION>}/
+  Transports/{XCS|<WARVERSION>}/
+```
+
+6. Prefer decompiled sources in `war-pipeline/decompiled/eip-VERSION/` as ground truth for that release.
+7. Optional screenshots via freeform capture inbox; docs must stand alone without them.
