@@ -25,7 +25,7 @@ Master list of **Listeners**, **Processors**, and **Transports** from **`eip.war
 ## Documentation progress summary
 
 - **Listeners:** 1 of 51 UI types documented in at least one version
-- **Processors:** 3 of 144 UI types documented in at least one version
+- **Processors:** 4 of 144 UI types documented in at least one version
 - **Transports:** 0 of 40 UI types documented in at least one version
 
 ### PDFs generated so far
@@ -36,6 +36,7 @@ Master list of **Listeners**, **Processors**, and **Transports** from **`eip.war
 | Data Attribute Swapper | Processor | 26R1.11 | `Processors/26R1.11/PilotFish-Data-Attribute-Swapper-Reference-26R1.11.pdf` |
 | Execute Script | Processor | 23R1.127, 26R1.11 | `Processors/23R1.127/PilotFish-Execute-Script-Reference-23R1.127.pdf`; `Processors/26R1.11/PilotFish-Execute-Script-Reference-26R1.11.pdf` |
 | Process Orchestration | Processor | 26R1.11 | `Processors/26R1.11/PilotFish-Orchestration-Processor-Reference-26R1.11.pdf` |
+| EDI Identification | Processor | 26R1.11 | `Processors/26R1.11/PilotFish-EDI-Identification-Reference-26R1.11.pdf` |
 
 \newpage
 
@@ -148,7 +149,7 @@ UI types from 26R1.11 classes in the `AbstractProcessor` hierarchy that implemen
 | EBCDIC (Input) | `EbcdicInputProcessor` |  |  |  |  |  |  |
 | EBCDIC (Output) | `EbcdicOutputProcessor` |  |  |  |  |  |  |
 | EDI 999 Generation | `Edi999GenerationProcessor` |  |  |  |  |  |  |
-| EDI Identification | `EdiIdentificationProcessor` |  |  |  |  |  |  |
+| EDI Identification | `EdiIdentificationProcessor` |  |  |  |  |  | Yes |
 | EDI SNIP Validation | `EdiSNIPValidationProcessor` |  |  |  |  |  |  |
 | EDI to Key Values | `EDIKeyValueProcessor` |  |  |  |  |  |  |
 | EDI Validation | `EdiValidationProcessor` |  |  |  |  |  |  |

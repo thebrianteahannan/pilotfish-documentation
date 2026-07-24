@@ -23,6 +23,9 @@
     },
     "Processor|Process Orchestration": {
       "26R1.11": "Processors/26R1.11/PilotFish-Orchestration-Processor-Reference-26R1.11.pdf"
+    },
+    "Processor|EDI Identification": {
+      "26R1.11": "Processors/26R1.11/PilotFish-EDI-Identification-Reference-26R1.11.pdf"
     }
   },
   "modules": [
