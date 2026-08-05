@@ -1,0 +1,855 @@
+{
+  "inventory_unique": 235,
+  "inventory_done": 235,
+  "inventory_pct": 100.0,
+  "sandbox_unique": 27,
+  "sandbox_done": 27,
+  "sandbox_pct": 100.0,
+  "demo_keys": {
+    "Processor|EDI": [
+      "edi-837-snip-sqlserver"
+    ],
+    "Routing|Conditional Node Router": [
+      "edi-837-snip-sqlserver",
+      "fhir-patient-exchange",
+      "hl7-healthcare-automation"
+    ],
+    "Processor|Data Attribute Swapper": [
+      "edi-837-snip-sqlserver",
+      "fhir-patient-exchange"
+    ],
+    "Processor|File Writing": [
+      "doc-healthcare-hl7-workflow",
+      "edi-835-oci-bucket",
+      "edi-837-snip-sqlserver",
+      "fhir-patient-exchange",
+      "hl7-healthcare-automation",
+      "medical-device-hl7-ehr",
+      "medical-lab-hl7-llp"
+    ],
+    "Processor|XPath Evaluation": [
+      "doc-healthcare-hl7-workflow",
+      "edi-835-oci-bucket",
+      "edi-837-snip-sqlserver",
+      "fhir-patient-exchange"
+    ],
+    "Listener|Programmable (Trigger)": [
+      "doc-healthcare-hl7-workflow",
+      "edi-837-snip-sqlserver"
+    ],
+    "Processor|XPath": [
+      "edi-835-oci-bucket",
+      "edi-837-snip-sqlserver"
+    ],
+    "Transport|Directory / File": [
+      "doc-healthcare-hl7-workflow",
+      "edi-835-oci-bucket",
+      "edi-837-snip-sqlserver",
+      "hl7-healthcare-automation",
+      "sqlserver-pilotfish-demo"
+    ],
+    "Processor|EDI SNIP Validation": [
+      "edi-837-snip-sqlserver"
+    ],
+    "Processor|XSLT Transformation": [
+      "doc-healthcare-hl7-workflow",
+      "edi-835-oci-bucket",
+      "edi-837-snip-sqlserver",
+      "fhir-patient-exchange",
+      "hl7-healthcare-automation"
+    ],
+    "Transport|Route to Route": [
+      "doc-healthcare-hl7-workflow",
+      "edi-837-snip-sqlserver"
+    ],
+    "Listener|Database Polling (SQL)": [
+      "doc-healthcare-hl7-workflow",
+      "edi-837-snip-sqlserver",
+      "sqlserver-pilotfish-demo"
+    ],
+    "Processor|Database (SQL)": [
+      "fhir-patient-exchange"
+    ],
+    "Processor|Attribute Population": [
+      "doc-healthcare-hl7-workflow",
+      "edi-835-oci-bucket",
+      "fhir-patient-exchange"
+    ],
+    "Processor|Http Response Headers": [
+      "fhir-patient-exchange"
+    ],
+    "Transport|Synchronous Response": [
+      "fhir-patient-exchange"
+    ],
+    "Processor|RegEx Into Transaction Attribute": [
+      "fhir-patient-exchange"
+    ],
+    "Processor|Http Response Status Code": [
+      "fhir-patient-exchange"
+    ],
+    "Processor|Static File": [
+      "fhir-patient-exchange"
+    ],
+    "Listener|RESTful Web Service": [
+      "fhir-patient-exchange"
+    ],
+    "Listener|HL7 LLP": [
+      "medical-device-hl7-ehr",
+      "medical-lab-hl7-llp"
+    ],
+    "Processor|HL7 Validation": [
+      "medical-device-hl7-ehr",
+      "medical-lab-hl7-llp"
+    ],
+    "Transport|HL7 MLLP (Simple)": [
+      "medical-device-hl7-ehr",
+      "medical-lab-hl7-llp"
+    ],
+    "Transport|Database (SQL)": [
+      "hl7-healthcare-automation"
+    ],
+    "Listener|Directory / File": [
+      "edi-835-oci-bucket",
+      "hl7-healthcare-automation"
+    ],
+    "Listener|FTP / SFTP": [
+      "edi-835-oci-bucket"
+    ],
+    "Transport|OciObjectStorageTransport": [
+      "edi-835-oci-bucket"
+    ]
+  },
+  "docs_by_key": {
+    "Listener|Directory / File": {
+      "XCS": "Listeners/XCS/PilotFish-Directory-Listener-Reference.pdf",
+      "26R1.11": "Listeners/26R1.11/PilotFish-Directory-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Legacy - JMS": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Legacy-JMS-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Execute Command Line": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Execute-Command-Line-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Splunk Search": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Splunk-Search-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|RESTful Web Service": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-RESTful-Web-Service-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Socrata Open Data": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Socrata-Open-Data-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Kafka": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Kafka-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Google Cloud Storage": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Google-Cloud-Storage-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Directory ZIP": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Directory-ZIP-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Process Orchestration": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Process-Orchestration-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Null (Empty/Trigger)": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Null-Empty-Trigger-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|HL7 LLP": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-HL7-LLP-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|FTP / SFTP": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-FTP-SFTP-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Throttled File": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Throttled-File-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|RabbitMQ": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-RabbitMQ-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|HTTP Form/POST": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-HTTP-Form-POST-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|MQTT": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-MQTT-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Hadoop HDFS": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Hadoop-HDFS-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Throttled EDI File": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Throttled-EDI-File-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|AWS S3": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-AWS-S3-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Saturation": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Saturation-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|HTTP Generic Post": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-HTTP-Generic-Post-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Email (POP3/IMAP)": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Email-POP3-IMAP-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|LDAP Search": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-LDAP-Search-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Static Polling": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Static-Polling-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|SMTP Server": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-SMTP-Server-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|API XL": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-API-XL-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|MongoDB": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-MongoDB-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Transaction Event Listener": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Transaction-Event-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Database Table (SQL)": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Database-Table-SQL-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Serial": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Serial-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Legacy - WebSphere MQ Series Listener": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Legacy-WebSphere-MQ-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Database Reporting": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Database-Reporting-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|MSMQ Listener": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-MSMQ-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|SOAP Web Service": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-SOAP-Web-Service-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|File Record Forking": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-File-Record-Forking-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Redis": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Redis-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Partial File Listener": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Partial-File-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Database Polling (SQL)": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Database-Polling-SQL-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|VistA RPC": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-VistA-RPC-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Throttled CSV File": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Throttled-CSV-File-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|HTTP Form File Post": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-HTTP-Form-File-Post-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Programmable (Trigger)": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Programmable-Trigger-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Statistical Collection": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Statistical-Collection-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|AWS SQS": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-AWS-SQS-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|AS2": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-AS2-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|HTTP Post": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-HTTP-Post-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Generic Socket": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Generic-Socket-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|Database Table Insert Stage Listener": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-Database-Table-Insert-Stage-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|HTTP Get": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-HTTP-Get-Listener-Reference-26R1.11.pdf"
+    },
+    "Listener|UDP": {
+      "26R1.11": "Listeners/26R1.11/PilotFish-UDP-Listener-Reference-26R1.11.pdf"
+    },
+    "Routing|Conditional Node Router": {
+      "26R1.11": "Routing/26R1.11/PilotFish-Conditional-Node-Router-Reference-26R1.11.pdf"
+    },
+    "Processor|Execute Script": {
+      "23R1.127": "Processors/23R1.127/PilotFish-Execute-Script-Reference-23R1.127.pdf",
+      "26R1.11": "Processors/26R1.11/PilotFish-Execute-Script-Reference-26R1.11.pdf"
+    },
+    "Processor|MTOM Output": {
+      "26R1.11": "Processors/26R1.11/PilotFish-MTOM-Output-Reference-26R1.11.pdf"
+    },
+    "Processor|File Writing": {
+      "26R1.11": "Processors/26R1.11/PilotFish-File-Writing-Reference-26R1.11.pdf"
+    },
+    "Processor|Hex (Output)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Hex-Output-Reference-26R1.11.pdf"
+    },
+    "Processor|SOAP Unwrap": {
+      "26R1.11": "Processors/26R1.11/PilotFish-SOAP-Unwrap-Reference-26R1.11.pdf"
+    },
+    "Processor|Static Attribute Map": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Static-Attribute-Map-Reference-26R1.11.pdf"
+    },
+    "Processor|Counter": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Counter-Reference-26R1.11.pdf"
+    },
+    "Processor|VistA RPC Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-VistA-RPC-Processor-Reference-26R1.11.pdf"
+    },
+    "Processor|MIME Configured Output": {
+      "26R1.11": "Processors/26R1.11/PilotFish-MIME-Configured-Output-Reference-26R1.11.pdf"
+    },
+    "Processor|Execute Command Line": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Execute-Command-Line-Reference-26R1.11.pdf"
+    },
+    "Processor|Character Encoding": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Character-Encoding-Reference-26R1.11.pdf"
+    },
+    "Processor|OpenAI": {
+      "26R1.11": "Processors/26R1.11/PilotFish-OpenAI-Reference-26R1.11.pdf"
+    },
+    "Processor|Schema Validation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Schema-Validation-Reference-26R1.11.pdf"
+    },
+    "Processor|AWS STS Role Token Retrieval": {
+      "26R1.11": "Processors/26R1.11/PilotFish-AWS-STS-Role-Token-Retrieval-Reference-26R1.11.pdf"
+    },
+    "Processor|AL3 Compression": {
+      "26R1.11": "Processors/26R1.11/PilotFish-AL3-Compression-Reference-26R1.11.pdf"
+    },
+    "Processor|ZIP Archive Decompression": {
+      "26R1.11": "Processors/26R1.11/PilotFish-ZIP-Archive-Decompression-Reference-26R1.11.pdf"
+    },
+    "Processor|HL7 Identification": {
+      "26R1.11": "Processors/26R1.11/PilotFish-HL7-Identification-Reference-26R1.11.pdf"
+    },
+    "Processor|PDF Text Extractor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-PDF-Text-Extractor-Reference-26R1.11.pdf"
+    },
+    "Processor|HL7 Validation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-HL7-Validation-Reference-26R1.11.pdf"
+    },
+    "Processor|Text RegEx Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Text-RegEx-Reference-26R1.11.pdf"
+    },
+    "Processor|AL3 Decompression": {
+      "26R1.11": "Processors/26R1.11/PilotFish-AL3-Decompression-Reference-26R1.11.pdf"
+    },
+    "Processor|Data Attribute Swapper": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Data-Attribute-Swapper-Reference-26R1.11.pdf"
+    },
+    "Processor|AWS Secret Retrieval": {
+      "26R1.11": "Processors/26R1.11/PilotFish-AWS-Secret-Retrieval-Reference-26R1.11.pdf"
+    },
+    "Processor|Validation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Validation-Reference-26R1.11.pdf"
+    },
+    "Processor|Excel Sheet Converter": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Excel-Sheet-Converter-Reference-26R1.11.pdf"
+    },
+    "Processor|Multipage TIFF to XML": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Multipage-TIFF-to-XML-Reference-26R1.11.pdf"
+    },
+    "Processor|Stream Normalizer": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Stream-Normalizer-Reference-26R1.11.pdf"
+    },
+    "Processor|File Deletion": {
+      "26R1.11": "Processors/26R1.11/PilotFish-File-Deletion-Reference-26R1.11.pdf"
+    },
+    "Processor|SOAP Wrap": {
+      "26R1.11": "Processors/26R1.11/PilotFish-SOAP-Wrap-Reference-26R1.11.pdf"
+    },
+    "Processor|SOAP MTOM Unwrap Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-SOAP-MTOM-Unwrap-Reference-26R1.11.pdf"
+    },
+    "Processor|FOP Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-FOP-Processor-Reference-26R1.11.pdf"
+    },
+    "Processor|XPath": {
+      "26R1.11": "Processors/26R1.11/PilotFish-XPath-Forking-Reference-26R1.11.pdf"
+    },
+    "Processor|Jasper Reports": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Jasper-Reports-Reference-26R1.11.pdf"
+    },
+    "Processor|TAR Decompression": {
+      "26R1.11": "Processors/26R1.11/PilotFish-TAR-Decompression-Reference-26R1.11.pdf"
+    },
+    "Processor|Execute XQuery": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Execute-XQuery-Reference-26R1.11.pdf"
+    },
+    "Processor|Transformation Service Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Transformation-Service-Reference-26R1.11.pdf"
+    },
+    "Processor|Store Attribute": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Store-Attribute-Reference-26R1.11.pdf"
+    },
+    "Processor|Debug Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Debug-Processor-Reference-26R1.11.pdf"
+    },
+    "Processor|URL Decoder": {
+      "26R1.11": "Processors/26R1.11/PilotFish-URL-Decoder-Reference-26R1.11.pdf"
+    },
+    "Processor|Java Objects (Input)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Java-Objects-Input-Reference-26R1.11.pdf"
+    },
+    "Processor|MIME Attachments Input": {
+      "26R1.11": "Processors/26R1.11/PilotFish-MIME-Attachments-Input-Reference-26R1.11.pdf"
+    },
+    "Processor|XPath Evaluation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-XPath-Evaluation-Reference-26R1.11.pdf"
+    },
+    "Processor|Attribute Assertion": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Attribute-Assertion-Reference-26R1.11.pdf"
+    },
+    "Processor|EDI 999 Generation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-EDI-999-Generation-Reference-26R1.11.pdf"
+    },
+    "Processor|Decompression (ZIP)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Decompression-ZIP-Reference-26R1.11.pdf"
+    },
+    "Processor|Attribute Removal": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Attribute-Removal-Reference-26R1.11.pdf"
+    },
+    "Processor|JSON Web Token Validation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-JSON-Web-Token-Validation-Reference-26R1.11.pdf"
+    },
+    "Processor|Attribute Concatenation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Attribute-Concatenation-Reference-26R1.11.pdf"
+    },
+    "Processor|XML Wrap": {
+      "26R1.11": "Processors/26R1.11/PilotFish-XML-Wrap-Reference-26R1.11.pdf"
+    },
+    "Processor|Database Metadata Listing": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Database-Metadata-Listing-Reference-26R1.11.pdf"
+    },
+    "Processor|HttpResponse to Stored Headers": {
+      "26R1.11": "Processors/26R1.11/PilotFish-HttpResponse-to-Stored-Headers-Reference-26R1.11.pdf"
+    },
+    "Processor|RegEx Into Transaction Attribute": {
+      "26R1.11": "Processors/26R1.11/PilotFish-RegEx-Into-Transaction-Attribute-Reference-26R1.11.pdf"
+    },
+    "Processor|EBCDIC (Input)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-EBCDIC-Input-Reference-26R1.11.pdf"
+    },
+    "Processor|Token Introspection Validation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Token-Introspection-Validation-Reference-26R1.11.pdf"
+    },
+    "Processor|Splunk Event Logging": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Splunk-Event-Logging-Reference-26R1.11.pdf"
+    },
+    "Processor|PDF Flatten Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-PDF-Flatten-Reference-26R1.11.pdf"
+    },
+    "Processor|LLM XL": {
+      "26R1.11": "Processors/26R1.11/PilotFish-LLM-XL-Reference-26R1.11.pdf"
+    },
+    "Processor|Http Response Status Code": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Http-Response-Status-Code-Reference-26R1.11.pdf"
+    },
+    "Processor|GZIP Decompression": {
+      "26R1.11": "Processors/26R1.11/PilotFish-GZIP-Decompression-Reference-26R1.11.pdf"
+    },
+    "Processor|Exception Thrower": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Exception-Thrower-Reference-26R1.11.pdf"
+    },
+    "Processor|Authentication": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Authentication-Reference-26R1.11.pdf"
+    },
+    "Processor|Database Query Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Database-Query-Processor-Reference-26R1.11.pdf"
+    },
+    "Processor|XSLT Transformation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-XSLT-Transformation-Reference-26R1.11.pdf"
+    },
+    "Processor|Ant Project Execution": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Ant-Project-Execution-Reference-26R1.11.pdf"
+    },
+    "Processor|Record Extension": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Record-Extension-Reference-26R1.11.pdf"
+    },
+    "Processor|DOC Text Extractor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-DOC-Text-Extractor-Reference-26R1.11.pdf"
+    },
+    "Processor|XPath (Un)Escaping": {
+      "26R1.11": "Processors/26R1.11/PilotFish-XPath-UnEscaping-Reference-26R1.11.pdf"
+    },
+    "Processor|Azure File Storage": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Azure-File-Storage-Reference-26R1.11.pdf"
+    },
+    "Processor|XPath Insertion": {
+      "26R1.11": "Processors/26R1.11/PilotFish-XPath-Insertion-Reference-26R1.11.pdf"
+    },
+    "Processor|Synchronous Response": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Synchronous-Response-Reference-26R1.11.pdf"
+    },
+    "Processor|PostgreSQL Copy": {
+      "26R1.11": "Processors/26R1.11/PilotFish-PostgreSQL-Copy-Reference-26R1.11.pdf"
+    },
+    "Processor|Skip SNIP Validation Rules": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Skip-SNIP-Validation-Rules-Reference-26R1.11.pdf"
+    },
+    "Processor|PDF Filling": {
+      "26R1.11": "Processors/26R1.11/PilotFish-PDF-Filling-Reference-26R1.11.pdf"
+    },
+    "Processor|RTF Text Extractor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-RTF-Text-Extractor-Reference-26R1.11.pdf"
+    },
+    "Processor|SHA1 Hashing": {
+      "26R1.11": "Processors/26R1.11/PilotFish-SHA1-Hashing-Reference-26R1.11.pdf"
+    },
+    "Processor|XML Normalization": {
+      "26R1.11": "Processors/26R1.11/PilotFish-XML-Normalization-Reference-26R1.11.pdf"
+    },
+    "Processor|PDF Merge Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-PDF-Merge-Reference-26R1.11.pdf"
+    },
+    "Processor|Blank XML Into Data": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Blank-XML-Into-Data-Reference-26R1.11.pdf"
+    },
+    "Processor|Database (SQL)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Database-SQL-Processor-Reference-26R1.11.pdf"
+    },
+    "Processor|Compare to Reference XML File": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Compare-to-Reference-XML-File-Reference-26R1.11.pdf"
+    },
+    "Processor|Transaction Audit": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Transaction-Audit-Reference-26R1.11.pdf"
+    },
+    "Processor|EDI Validation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-EDI-Validation-Reference-26R1.11.pdf"
+    },
+    "Processor|Duplication Check": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Duplication-Check-Reference-26R1.11.pdf"
+    },
+    "Processor|ZIP Archive Compression": {
+      "26R1.11": "Processors/26R1.11/PilotFish-ZIP-Archive-Compression-Reference-26R1.11.pdf"
+    },
+    "Processor|Namespace XML": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Namespace-XML-Reference-26R1.11.pdf"
+    },
+    "Processor|Automatic Character Encoding": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Automatic-Character-Encoding-Reference-26R1.11.pdf"
+    },
+    "Processor|Base64 (Input)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Base64-Input-Reference-26R1.11.pdf"
+    },
+    "Processor|Peek": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Peek-Reference-26R1.11.pdf"
+    },
+    "Processor|File Initialization Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-File-Initialization-Reference-26R1.11.pdf"
+    },
+    "Processor|PDF To XML": {
+      "26R1.11": "Processors/26R1.11/PilotFish-PDF-To-XML-Reference-26R1.11.pdf"
+    },
+    "Processor|JDBC Lookup Context Manager": {
+      "26R1.11": "Processors/26R1.11/PilotFish-JDBC-Lookup-Context-Manager-Reference-26R1.11.pdf"
+    },
+    "Processor|Regular Expression (RegEx)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Regular-Expression-RegEx-Reference-26R1.11.pdf"
+    },
+    "Processor|Attribute Population": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Attribute-Population-Reference-26R1.11.pdf"
+    },
+    "Processor|EDI Identification": {
+      "26R1.11": "Processors/26R1.11/PilotFish-EDI-Identification-Reference-26R1.11.pdf"
+    },
+    "Processor|Azure Blob Storage": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Azure-Blob-Storage-Reference-26R1.11.pdf"
+    },
+    "Processor|EDI": {
+      "26R1.11": "Processors/26R1.11/PilotFish-EDI-Transformation-Reference-26R1.11.pdf"
+    },
+    "Processor|File Time Setter": {
+      "26R1.11": "Processors/26R1.11/PilotFish-File-Time-Setter-Reference-26R1.11.pdf"
+    },
+    "Processor|Attributes to XML Content": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Attributes-to-XML-Content-Reference-26R1.11.pdf"
+    },
+    "Processor|Pause Transaction": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Pause-Transaction-Reference-26R1.11.pdf"
+    },
+    "Processor|JSON Formatting": {
+      "26R1.11": "Processors/26R1.11/PilotFish-JSON-Formatting-Reference-26R1.11.pdf"
+    },
+    "Processor|AWS Textract": {
+      "26R1.11": "Processors/26R1.11/PilotFish-AWS-Textract-Reference-26R1.11.pdf"
+    },
+    "Processor|End of Line Conversion": {
+      "26R1.11": "Processors/26R1.11/PilotFish-End-of-Line-Conversion-Reference-26R1.11.pdf"
+    },
+    "Processor|MD5 Hashing": {
+      "26R1.11": "Processors/26R1.11/PilotFish-MD5-Hashing-Reference-26R1.11.pdf"
+    },
+    "Processor|DICOM Operation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-DICOM-Operation-Reference-26R1.11.pdf"
+    },
+    "Processor|MIME Configured Input": {
+      "26R1.11": "Processors/26R1.11/PilotFish-MIME-Configured-Input-Reference-26R1.11.pdf"
+    },
+    "Processor|Email Operation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Email-Operation-Reference-26R1.11.pdf"
+    },
+    "Processor|EBCDIC (Output)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-EBCDIC-Output-Reference-26R1.11.pdf"
+    },
+    "Processor|eForms Filling Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-eForms-Filling-Reference-26R1.11.pdf"
+    },
+    "Processor|API XL": {
+      "26R1.11": "Processors/26R1.11/PilotFish-API-XL-Processor-Reference-26R1.11.pdf"
+    },
+    "Processor|ZIP Decompress To Directory": {
+      "26R1.11": "Processors/26R1.11/PilotFish-ZIP-Decompress-To-Directory-Reference-26R1.11.pdf"
+    },
+    "Processor|Listener Trigger": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Listener-Trigger-Reference-26R1.11.pdf"
+    },
+    "Processor|GZIP Compression": {
+      "26R1.11": "Processors/26R1.11/PilotFish-GZIP-Compression-Reference-26R1.11.pdf"
+    },
+    "Processor|OGNL Joining Processor": {
+      "26R1.11": "Processors/26R1.11/PilotFish-OGNL-Joining-Reference-26R1.11.pdf"
+    },
+    "Processor|Base64 (Output)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Base64-Output-Reference-26R1.11.pdf"
+    },
+    "Processor|Command Line XML Generator": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Command-Line-XML-Generator-Reference-26R1.11.pdf"
+    },
+    "Processor|File Operation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-File-Operation-Reference-26R1.11.pdf"
+    },
+    "Processor|Call Route": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Call-Route-Reference-26R1.11.pdf"
+    },
+    "Processor|UTF16 Decoding": {
+      "26R1.11": "Processors/26R1.11/PilotFish-UTF16-Decoding-Reference-26R1.11.pdf"
+    },
+    "Processor|AL3 Delimiting": {
+      "26R1.11": "Processors/26R1.11/PilotFish-AL3-Delimiting-Reference-26R1.11.pdf"
+    },
+    "Processor|EDI to Key Values": {
+      "26R1.11": "Processors/26R1.11/PilotFish-EDI-to-Key-Values-Reference-26R1.11.pdf"
+    },
+    "Processor|JSON Web Token Generator": {
+      "26R1.11": "Processors/26R1.11/PilotFish-JSON-Web-Token-Generator-Reference-26R1.11.pdf"
+    },
+    "Processor|TAR Compression": {
+      "26R1.11": "Processors/26R1.11/PilotFish-TAR-Compression-Reference-26R1.11.pdf"
+    },
+    "Processor|Directory Concatenation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Directory-Concatenation-Reference-26R1.11.pdf"
+    },
+    "Processor|Static File": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Static-File-Reference-26R1.11.pdf"
+    },
+    "Processor|Command Line Data Escaping": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Command-Line-Data-Escaping-Reference-26R1.11.pdf"
+    },
+    "Processor|Http Response Headers": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Http-Response-Headers-Reference-26R1.11.pdf"
+    },
+    "Processor|XPath Value Retrieval": {
+      "26R1.11": "Processors/26R1.11/PilotFish-XPath-Value-Retrieval-Reference-26R1.11.pdf"
+    },
+    "Processor|XML Formatting": {
+      "26R1.11": "Processors/26R1.11/PilotFish-XML-Formatting-Reference-26R1.11.pdf"
+    },
+    "Processor|Throttling Response": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Throttling-Response-Reference-26R1.11.pdf"
+    },
+    "Processor|Compression (ZIP)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Compression-ZIP-Reference-26R1.11.pdf"
+    },
+    "Processor|Content Wrapping": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Content-Wrapping-Reference-26R1.11.pdf"
+    },
+    "Processor|AWS Transcribe": {
+      "26R1.11": "Processors/26R1.11/PilotFish-AWS-Transcribe-Reference-26R1.11.pdf"
+    },
+    "Processor|Transaction Database Insertion": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Transaction-Database-Insertion-Reference-26R1.11.pdf"
+    },
+    "Processor|Properties to Attributes": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Properties-to-Attributes-Reference-26R1.11.pdf"
+    },
+    "Processor|Directory Listing": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Directory-Listing-Reference-26R1.11.pdf"
+    },
+    "Processor|MIME Attachments Output": {
+      "26R1.11": "Processors/26R1.11/PilotFish-MIME-Attachments-Output-Reference-26R1.11.pdf"
+    },
+    "Processor|Log Message": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Log-Message-Reference-26R1.11.pdf"
+    },
+    "Processor|Process Orchestration": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Orchestration-Processor-Reference-26R1.11.pdf"
+    },
+    "Processor|SOAP Attachment": {
+      "26R1.11": "Processors/26R1.11/PilotFish-SOAP-Attachment-Reference-26R1.11.pdf"
+    },
+    "Processor|Read/Write Attributes": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Read-Write-Attributes-Reference-26R1.11.pdf"
+    },
+    "Processor|Byte Order Mark (BOM) Removal": {
+      "26R1.11": "Processors/26R1.11/PilotFish-BOM-Removal-Reference-26R1.11.pdf"
+    },
+    "Processor|Java Objects (Output)": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Java-Objects-Output-Reference-26R1.11.pdf"
+    },
+    "Processor|EDI SNIP Validation": {
+      "26R1.11": "Processors/26R1.11/PilotFish-EDI-SNIP-Validation-Reference-26R1.11.pdf"
+    },
+    "Processor|Transaction Data Population": {
+      "26R1.11": "Processors/26R1.11/PilotFish-Transaction-Data-Population-Reference-26R1.11.pdf"
+    },
+    "Processor|MTOM Input": {
+      "26R1.11": "Processors/26R1.11/PilotFish-MTOM-Input-Reference-26R1.11.pdf"
+    },
+    "Processor|XPath Encoding": {
+      "26R1.11": "Processors/26R1.11/PilotFish-XPath-Encoding-Reference-26R1.11.pdf"
+    },
+    "Processor|RabbitMQ Response": {
+      "26R1.11": "Processors/26R1.11/PilotFish-RabbitMQ-Response-Reference-26R1.11.pdf"
+    },
+    "Transport|OciObjectStorageTransport": {
+      "Custom": "Transports/26R1.11/PilotFish-OCI-Object-Storage-Transport-Reference-Custom.pdf"
+    },
+    "Transport|MongoDB": {
+      "26R1.11": "Transports/26R1.11/PilotFish-MongoDB-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|NULL Transport": {
+      "26R1.11": "Transports/26R1.11/PilotFish-NULL-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|UDP": {
+      "26R1.11": "Transports/26R1.11/PilotFish-UDP-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|CLI Response": {
+      "26R1.11": "Transports/26R1.11/PilotFish-CLI-Response-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|AWS S3": {
+      "26R1.11": "Transports/26R1.11/PilotFish-AWS-S3-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|RESTful Web Service": {
+      "26R1.11": "Transports/26R1.11/PilotFish-RESTful-Web-Service-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|FTP / SFTP": {
+      "26R1.11": "Transports/26R1.11/PilotFish-FTP-SFTP-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|MQTT": {
+      "26R1.11": "Transports/26R1.11/PilotFish-MQTT-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|VistA RPC": {
+      "26R1.11": "Transports/26R1.11/PilotFish-VistA-RPC-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|HTTP Post": {
+      "26R1.11": "Transports/26R1.11/PilotFish-HTTP-Post-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Database (SQL)": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Database-SQL-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|AWS SQS": {
+      "26R1.11": "Transports/26R1.11/PilotFish-AWS-SQS-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Process Orchestration": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Process-Orchestration-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Legacy - WebSphere MQ Series Transport": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Legacy-WebSphere-MQ-Series-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Socrata Open Data": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Socrata-Open-Data-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|RabbitMQ": {
+      "26R1.11": "Transports/26R1.11/PilotFish-RabbitMQ-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Hadoop HDFS": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Hadoop-HDFS-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|AWS SNS": {
+      "26R1.11": "Transports/26R1.11/PilotFish-AWS-SNS-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Splunk Event Logging": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Splunk-Event-Logging-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Database Table (SQL)": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Database-Table-SQL-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|API XL": {
+      "26R1.11": "Transports/26R1.11/PilotFish-API-XL-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Generic Socket": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Generic-Socket-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Kafka": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Kafka-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Directory / File": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Directory-File-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|HL7 MLLP (Simple)": {
+      "26R1.11": "Transports/26R1.11/PilotFish-HL7-MLLP-Simple-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Listener Trigger": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Listener-Trigger-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Redis": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Redis-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|LDAP": {
+      "26R1.11": "Transports/26R1.11/PilotFish-LDAP-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Google Cloud Storage": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Google-Cloud-Storage-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Ping / Fail": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Ping-Fail-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Ant": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Ant-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|AS2": {
+      "26R1.11": "Transports/26R1.11/PilotFish-AS2-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Email (SMTP)": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Email-SMTP-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Legacy - JMS": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Legacy-JMS-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|SOAP Web Service": {
+      "26R1.11": "Transports/26R1.11/PilotFish-SOAP-Web-Service-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Route to Route": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Route-to-Route-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|MSMQ Transport": {
+      "26R1.11": "Transports/26R1.11/PilotFish-MSMQ-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Synchronous Response": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Synchronous-Response-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|Execute Command Line": {
+      "26R1.11": "Transports/26R1.11/PilotFish-Execute-Command-Line-Transport-Reference-26R1.11.pdf"
+    },
+    "Transport|HTTP Form Post": {
+      "26R1.11": "Transports/26R1.11/PilotFish-HTTP-Form-Post-Transport-Reference-26R1.11.pdf"
+    }
+  },
+  "listener_done": 51,
+  "listener_unique": 51,
+  "listener_pct": 100.0,
+  "transport_done": 40,
+  "transport_unique": 40,
+  "transport_pct": 100.0,
+  "processor_done": 144,
+  "processor_unique": 144,
+  "processor_pct": 100.0
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PilotFish Docs Search</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <header class="hero">
+    <p class="brand">PilotFish Docs</p>
+    <h1>Search every reference PDF</h1>
+    <p class="lede">Names and full text across <span id="stat-count">…</span>. Empty search lists every module; type for autocomplete.</p>
+    <div class="search-shell" role="search">
+      <label class="sr-only" for="q">Search documentation</label>
+      <input id="q" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Listener, SQL-XML, HL7, EDI, delimiter…" autofocus />
+      <kbd class="hint">/</kbd>
+      <div id="suggest" class="suggest" hidden></div>
+    </div>
+    <div class="filters" id="filters"></div>
+  </header>
+
+  <main>
+    <div class="meta-row">
+      <p id="status">Loading index…</p>
+      <p id="timing"></p>
+    </div>
+    <section id="results" class="results" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <p>Index: <code>docs-search/data/corpus.json</code> · Rebuild: <code>python3 docs-search/build_index.py</code></p>
+  </footer>
+
+  <script src="vendor/minisearch.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

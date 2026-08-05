@@ -1,0 +1,392 @@
+{
+  "demos": [
+    "edi-835-oci-bucket",
+    "edi-837-snip-sqlserver",
+    "fhir-patient-exchange",
+    "hl7-healthcare-automation",
+    "medical-device-hl7-ehr",
+    "medical-lab-hl7-llp"
+  ],
+  "unique": [
+    {
+      "tag": "Listener",
+      "type": "Database Polling (SQL)",
+      "class": "com.pilotfish.eip.modules.db.DatabaseSqlListener",
+      "count": 1,
+      "demos": [
+        "edi-837-snip-sqlserver"
+      ],
+      "routes": [
+        "edi-837-snip-sqlserver/1 - Poll SQL Server Claims"
+      ]
+    },
+    {
+      "tag": "Listener",
+      "type": "Directory / File",
+      "class": "com.pilotfish.eip.modules.file.DirectoryListener",
+      "count": 2,
+      "demos": [
+        "edi-835-oci-bucket",
+        "hl7-healthcare-automation"
+      ],
+      "routes": [
+        "edi-835-oci-bucket/2 - Split ST JSON And OCI",
+        "hl7-healthcare-automation/1 - Process Hospital HL7"
+      ]
+    },
+    {
+      "tag": "Listener",
+      "type": "FTPListener",
+      "class": "com.pilotfish.eip.modules.file.ftp.FTPListener",
+      "count": 1,
+      "demos": [
+        "edi-835-oci-bucket"
+      ],
+      "routes": [
+        "edi-835-oci-bucket/1 - SFTP Poll And Stage"
+      ]
+    },
+    {
+      "tag": "Listener",
+      "type": "HL7 LLP",
+      "class": "com.pilotfish.eip.modules.hl7.HL7TCPListener",
+      "count": 2,
+      "demos": [
+        "medical-device-hl7-ehr",
+        "medical-lab-hl7-llp"
+      ],
+      "routes": [
+        "medical-device-hl7-ehr/1 - Process Device ORU LLP",
+        "medical-lab-hl7-llp/1 - Process Lab ORU LLP"
+      ]
+    },
+    {
+      "tag": "Listener",
+      "type": "Programmable (Trigger)",
+      "class": "com.pilotfish.eip.modules.core.TriggerableListener",
+      "count": 1,
+      "demos": [
+        "edi-837-snip-sqlserver"
+      ],
+      "routes": [
+        "edi-837-snip-sqlserver/2 - Generate 837 And SNIP"
+      ]
+    },
+    {
+      "tag": "Listener",
+      "type": "RESTful Web Service",
+      "class": "com.pilotfish.eip.modules.http.rest.RESTfulWebServiceListener",
+      "count": 2,
+      "demos": [
+        "fhir-patient-exchange"
+      ],
+      "routes": [
+        "fhir-patient-exchange/1 - FHIR Patient REST API"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "Attribute Population",
+      "class": "com.pilotfish.eip.modules.internal.TransactionAttributePopulationProcessor",
+      "count": 4,
+      "demos": [
+        "fhir-patient-exchange"
+      ],
+      "routes": [
+        "fhir-patient-exchange/1 - FHIR Patient REST API"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "Data Attribute Swapper",
+      "class": "com.pilotfish.eip.modules.internal.SaveDataToAttributeProcessor",
+      "count": 8,
+      "demos": [
+        "edi-837-snip-sqlserver",
+        "fhir-patient-exchange"
+      ],
+      "routes": [
+        "edi-837-snip-sqlserver/2 - Generate 837 And SNIP",
+        "fhir-patient-exchange/1 - FHIR Patient REST API"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "Database (SQL)",
+      "class": "com.pilotfish.eip.modules.db.DatabaseSqlProcessor",
+      "count": 4,
+      "demos": [
+        "fhir-patient-exchange"
+      ],
+      "routes": [
+        "fhir-patient-exchange/1 - FHIR Patient REST API"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "EDI",
+      "class": "com.pilotfish.eip.modules.transform.EDITransformationProcessor",
+      "count": 1,
+      "demos": [
+        "edi-837-snip-sqlserver"
+      ],
+      "routes": [
+        "edi-837-snip-sqlserver/2 - Generate 837 And SNIP"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "EDI SNIP Validation",
+      "class": "com.pilotfish.eip.modules.transform.edi.EdiSNIPValidationProcessor",
+      "count": 1,
+      "demos": [
+        "edi-837-snip-sqlserver"
+      ],
+      "routes": [
+        "edi-837-snip-sqlserver/2 - Generate 837 And SNIP"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "File Writing",
+      "class": "com.pilotfish.eip.modules.file.FileWriteProcessor",
+      "count": 16,
+      "demos": [
+        "edi-835-oci-bucket",
+        "edi-837-snip-sqlserver",
+        "fhir-patient-exchange",
+        "hl7-healthcare-automation",
+        "medical-device-hl7-ehr",
+        "medical-lab-hl7-llp"
+      ],
+      "routes": [
+        "edi-835-oci-bucket/1 - SFTP Poll And Stage",
+        "edi-835-oci-bucket/2 - Split ST JSON And OCI",
+        "edi-837-snip-sqlserver/1 - Poll SQL Server Claims",
+        "edi-837-snip-sqlserver/2 - Generate 837 And SNIP",
+        "fhir-patient-exchange/1 - FHIR Patient REST API",
+        "hl7-healthcare-automation/1 - Process Hospital HL7",
+        "medical-device-hl7-ehr/1 - Process Device ORU LLP",
+        "medical-lab-hl7-llp/1 - Process Lab ORU LLP"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "HL7 Validation",
+      "class": "com.pilotfish.eip.modules.hl7.HL7ValidationProcessor",
+      "count": 2,
+      "demos": [
+        "medical-device-hl7-ehr",
+        "medical-lab-hl7-llp"
+      ],
+      "routes": [
+        "medical-device-hl7-ehr/1 - Process Device ORU LLP",
+        "medical-lab-hl7-llp/1 - Process Lab ORU LLP"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "Http Response Headers",
+      "class": "com.pilotfish.eip.modules.http.AddHttpResponseHeadersProcessor",
+      "count": 8,
+      "demos": [
+        "fhir-patient-exchange"
+      ],
+      "routes": [
+        "fhir-patient-exchange/1 - FHIR Patient REST API"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "Http Response Status Code",
+      "class": "com.pilotfish.eip.modules.http.HttpResponseCodeProcessor",
+      "count": 6,
+      "demos": [
+        "fhir-patient-exchange"
+      ],
+      "routes": [
+        "fhir-patient-exchange/1 - FHIR Patient REST API"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "RegEx to Attribute",
+      "class": "com.pilotfish.eip.modules.other.RegExIntoTransactionAttributeProcessor",
+      "count": 8,
+      "demos": [
+        "fhir-patient-exchange"
+      ],
+      "routes": [
+        "fhir-patient-exchange/1 - FHIR Patient REST API"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "Static File",
+      "class": "com.pilotfish.eip.modules.file.StaticFileProcessor",
+      "count": 4,
+      "demos": [
+        "fhir-patient-exchange"
+      ],
+      "routes": [
+        "fhir-patient-exchange/1 - FHIR Patient REST API"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "TransactionAttributePopulationProcessor",
+      "class": "com.pilotfish.eip.modules.internal.TransactionAttributePopulationProcessor",
+      "count": 2,
+      "demos": [
+        "edi-835-oci-bucket"
+      ],
+      "routes": [
+        "edi-835-oci-bucket/2 - Split ST JSON And OCI"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "XPath",
+      "class": "com.pilotfish.eip.modules.other.XPathForkingProcessor",
+      "count": 2,
+      "demos": [
+        "edi-835-oci-bucket",
+        "edi-837-snip-sqlserver"
+      ],
+      "routes": [
+        "edi-835-oci-bucket/2 - Split ST JSON And OCI",
+        "edi-837-snip-sqlserver/2 - Generate 837 And SNIP"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "XPath Evaluation",
+      "class": "com.pilotfish.eip.modules.other.XPathEvaluatorProcessor",
+      "count": 4,
+      "demos": [
+        "edi-835-oci-bucket",
+        "edi-837-snip-sqlserver",
+        "fhir-patient-exchange"
+      ],
+      "routes": [
+        "edi-835-oci-bucket/2 - Split ST JSON And OCI",
+        "edi-837-snip-sqlserver/2 - Generate 837 And SNIP",
+        "fhir-patient-exchange/1 - FHIR Patient REST API"
+      ]
+    },
+    {
+      "tag": "Processor",
+      "type": "XSLT Transformation",
+      "class": "com.pilotfish.eip.modules.transform.XSLTProcessor",
+      "count": 8,
+      "demos": [
+        "edi-835-oci-bucket",
+        "edi-837-snip-sqlserver",
+        "fhir-patient-exchange",
+        "hl7-healthcare-automation"
+      ],
+      "routes": [
+        "edi-835-oci-bucket/2 - Split ST JSON And OCI",
+        "edi-837-snip-sqlserver/2 - Generate 837 And SNIP",
+        "fhir-patient-exchange/1 - FHIR Patient REST API",
+        "hl7-healthcare-automation/1 - Process Hospital HL7"
+      ]
+    },
+    {
+      "tag": "RoutingModule",
+      "type": "Conditional Node Router",
+      "class": "com.pilotfish.eip.modules.internal.ConditionalNodeRoutingModule",
+      "count": 5,
+      "demos": [
+        "edi-837-snip-sqlserver",
+        "fhir-patient-exchange",
+        "hl7-healthcare-automation"
+      ],
+      "routes": [
+        "edi-837-snip-sqlserver/1 - Poll SQL Server Claims",
+        "edi-837-snip-sqlserver/2 - Generate 837 And SNIP",
+        "fhir-patient-exchange/1 - FHIR Patient REST API",
+        "hl7-healthcare-automation/1 - Process Hospital HL7"
+      ]
+    },
+    {
+      "tag": "Transport",
+      "type": "Database (SQL)",
+      "class": "com.pilotfish.eip.modules.db.DatabaseSqlTransport",
+      "count": 1,
+      "demos": [
+        "hl7-healthcare-automation"
+      ],
+      "routes": [
+        "hl7-healthcare-automation/1 - Process Hospital HL7"
+      ]
+    },
+    {
+      "tag": "Transport",
+      "type": "Directory / File",
+      "class": "com.pilotfish.eip.modules.file.DirectoryTransport",
+      "count": 4,
+      "demos": [
+        "edi-835-oci-bucket",
+        "edi-837-snip-sqlserver",
+        "hl7-healthcare-automation"
+      ],
+      "routes": [
+        "edi-835-oci-bucket/1 - SFTP Poll And Stage",
+        "edi-837-snip-sqlserver/2 - Generate 837 And SNIP",
+        "hl7-healthcare-automation/1 - Process Hospital HL7"
+      ]
+    },
+    {
+      "tag": "Transport",
+      "type": "HL7 MLLP (Simple)",
+      "class": "com.pilotfish.eip.modules.hl7.HL7SimpleTransport",
+      "count": 2,
+      "demos": [
+        "medical-device-hl7-ehr",
+        "medical-lab-hl7-llp"
+      ],
+      "routes": [
+        "medical-device-hl7-ehr/1 - Process Device ORU LLP",
+        "medical-lab-hl7-llp/1 - Process Lab ORU LLP"
+      ]
+    },
+    {
+      "tag": "Transport",
+      "type": "OciObjectStorageTransport",
+      "class": "com.pilotfish.eip.modules.oci.OciObjectStorageTransport",
+      "count": 1,
+      "demos": [
+        "edi-835-oci-bucket"
+      ],
+      "routes": [
+        "edi-835-oci-bucket/2 - Split ST JSON And OCI"
+      ]
+    },
+    {
+      "tag": "Transport",
+      "type": "Route to Route",
+      "class": "com.pilotfish.eip.modules.internal.EIPTransport",
+      "count": 1,
+      "demos": [
+        "edi-837-snip-sqlserver"
+      ],
+      "routes": [
+        "edi-837-snip-sqlserver/1 - Poll SQL Server Claims"
+      ]
+    },
+    {
+      "tag": "Transport",
+      "type": "Synchronous Response",
+      "class": "com.pilotfish.eip.modules.internal.SynchronousResponseTransport",
+      "count": 8,
+      "demos": [
+        "fhir-patient-exchange"
+      ],
+      "routes": [
+        "fhir-patient-exchange/1 - FHIR Patient REST API"
+      ]
+    }
+  ],
+  "instances": 109
+}

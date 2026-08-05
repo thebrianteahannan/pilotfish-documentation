@@ -35,6 +35,8 @@ This document is a **deep dive** into the **EDI Identification** processor as sh
 | Processor type string | `EDI Identification` |
 | Description | `Creates transaction attributes for key segments for the provided EDI message` |
 
+**Dialect guide (after transform):** `PilotFish-EDI-XML-Guide-26R1.11.md` — XML shape once EDI Transformation runs (Identification itself uses **raw** X12).
+
 **Related EDI stack (same WAR / JAR):**
 
 | Class | Role |

@@ -1,0 +1,634 @@
+.route-graph-container {
+    -fx-background-color: #f5f7fb;
+}
+
+.graph-editor {
+    -fx-background-color: #f5f7fb;
+    -fx-grid-color: rgba(127, 145, 172, 0.28);
+}
+
+.graph-editor-node-layer,
+.graph-editor-connection-layer {
+    -fx-padding: 24;
+}
+
+.graph-editor-selection-box {
+    -fx-stroke: #2f80ed;
+    -fx-stroke-width: 1.25;
+    -fx-stroke-type: inside;
+    -fx-fill: rgba(47, 128, 237, 0.12);
+}
+
+.minimap {
+    -fx-background-color: #ffffff;
+    -fx-background-insets: 0;
+    -fx-border-color: #c8d2e2;
+    -fx-border-insets: 0;
+    -fx-border-width: 1;
+    -fx-effect: null;
+}
+
+.minimap-node {
+    -fx-stroke: #93a4bd;
+    -fx-stroke-type: inside;
+    -fx-stroke-width: 1;
+    -fx-fill: #edf3fb;
+}
+
+.minimap-node:selected {
+    -fx-stroke: #2f80ed;
+    -fx-fill: #dce9fb;
+}
+
+.minimap-locator {
+    -fx-border-color: #2f80ed;
+    -fx-border-style: solid inside;
+    -fx-border-width: 1.5;
+    -fx-background-color: rgba(47, 128, 237, 0.09);
+}
+
+.hyperlink.zoom {
+    -fx-min-width: 30;
+    -fx-pref-width: 30;
+    -fx-max-width: 30;
+    -fx-min-height: 22;
+    -fx-pref-height: 22;
+    -fx-max-height: 22;
+    -fx-padding: 0;
+    -fx-alignment: center;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #52627b;
+    -fx-underline: false;
+    -fx-border-color: #c8d2e2;
+    -fx-border-width: 1;
+    -fx-background-color: rgba(255, 255, 255, 0.94);
+}
+
+.hyperlink.zoom:hover {
+    -fx-text-fill: #1f66bd;
+    -fx-border-color: #8ab6ec;
+    -fx-background-color: #f3f8ff;
+}
+
+.hyperlink.zoom:pressed {
+    -fx-background-color: #e7f1ff;
+}
+
+.hyperlink.zoom:visited {
+    -fx-text-fill: #52627b;
+}
+
+.hyperlink.zoom-in,
+.hyperlink.zoom-out {
+    -fx-font-size: 11px;
+}
+
+.default-node-border {
+    -fx-stroke: #d4dbe8;
+    -fx-stroke-type: inside;
+    -fx-stroke-width: 1;
+    -fx-arc-width: 12;
+    -fx-arc-height: 12;
+    -fx-fill: null;
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.14), 18, 0.18, 0, 5);
+}
+
+.default-node-background {
+    -fx-fill: white;
+    -fx-opacity: 1;
+    -fx-stroke: null;
+    -fx-arc-width: 12;
+    -fx-arc-height: 12;
+}
+
+.default-node-background:selected {
+    -fx-fill: #f8fbff;
+}
+
+.default-node-selection-halo {
+    -fx-stroke: #2f80ed;
+    -fx-stroke-width: 1.5;
+    -fx-stroke-type: inside;
+    -fx-fill: null;
+}
+
+.route-node-content {
+    -fx-padding: 0 14 10 14;
+}
+
+.route-node-stripe {
+    -fx-min-height: 5;
+    -fx-pref-height: 5;
+    -fx-max-height: 5;
+    -fx-background-radius: 0 0 4 4;
+    -fx-background-color: #7a8ca8;
+}
+
+.route-node-kind {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #61708a;
+}
+
+.route-node-name {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172033;
+}
+
+.route-node-name-editor {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172033;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 3;
+    -fx-border-color: #8ab6ec;
+    -fx-border-radius: 3;
+    -fx-border-width: 1;
+    -fx-padding: 1 4 1 4;
+}
+
+.route-node-blank-controls {
+    -fx-padding: 2 0 0 0;
+    -fx-min-height: 54;
+    -fx-pref-height: 54;
+}
+
+.route-node-combo {
+    -fx-font-size: 11px;
+    -fx-text-fill: #172033;
+    -fx-opacity: 1;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 4;
+    -fx-border-color: #c8d2e2;
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+}
+
+.route-node-testing-status {
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.22), 6, 0.18, 0, 2);
+}
+
+.route-node-sync-indicator {
+    -fx-padding: 2 6 2 6;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+}
+
+.route-node-sync-indicator-enabled {
+    -fx-background-color: #e7f3ff;
+    -fx-border-color: #79aee6;
+    -fx-text-fill: #245f9f;
+}
+
+.route-node-sync-indicator-disabled {
+    -fx-background-color: #f3f5f8;
+    -fx-border-color: #bdc7d4;
+    -fx-text-fill: #61708a;
+}
+
+.route-node-incomplete-indicator {
+    -fx-min-width: 18;
+    -fx-min-height: 18;
+    -fx-alignment: center;
+    -fx-background-color: #fff4d7;
+    -fx-background-radius: 9;
+    -fx-border-color: #d99a1e;
+    -fx-border-radius: 9;
+    -fx-border-width: 1;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #9a5f00;
+    -fx-effect: dropshadow(gaussian, rgba(154, 95, 0, 0.25), 6, 0.14, 0, 2);
+}
+
+.route-node-debug-indicator {
+    -fx-padding: 2 6 2 6;
+    -fx-background-color: #eaf4ff;
+    -fx-background-radius: 8;
+    -fx-border-color: #3785d1;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #155b9f;
+}
+
+.route-node-debug-breakpoint .default-node-background {
+    -fx-stroke: #d63b3b;
+    -fx-stroke-width: 2;
+}
+
+.route-node-debug-active .default-node-background {
+    -fx-stroke: #3785d1;
+    -fx-stroke-width: 2;
+}
+
+.route-node-debug-pulse .default-node-background {
+    -fx-effect: dropshadow(gaussian, rgba(55, 133, 209, 0.78), 18, 0.42, 0, 0);
+}
+
+.route-node-debug-paused.route-node-debug-pulse .default-node-background {
+    -fx-effect: dropshadow(gaussian, rgba(224, 154, 32, 0.82), 18, 0.42, 0, 0);
+}
+
+.route-node-debug-error.route-node-debug-pulse .default-node-background {
+    -fx-effect: dropshadow(gaussian, rgba(201, 46, 59, 0.82), 18, 0.42, 0, 0);
+}
+
+.route-node-debug-paused .default-node-background {
+    -fx-stroke: #e09a20;
+    -fx-stroke-width: 3;
+}
+
+.route-node-debug-paused .route-node-debug-indicator {
+    -fx-background-color: #fff2cf;
+    -fx-border-color: #e09a20;
+    -fx-text-fill: #8a5400;
+}
+
+.route-node-debug-error .default-node-background {
+    -fx-stroke: #c92e3b;
+    -fx-stroke-width: 3;
+}
+
+.route-node-listener .route-node-stripe {
+    -fx-background-color: #2d8c9e;
+}
+
+.route-node-processor .route-node-stripe {
+    -fx-background-color: #4f75c8;
+}
+
+.route-node-transform .route-node-stripe {
+    -fx-background-color: #7a63c5;
+}
+
+.route-node-routing .route-node-stripe {
+    -fx-background-color: #b65a87;
+}
+
+.route-node-transport .route-node-stripe {
+    -fx-background-color: #2f8f64;
+}
+
+.route-node-post-processor .route-node-stripe {
+    -fx-background-color: #7b8d37;
+}
+
+.route-node-listener .route-node-kind {
+    -fx-text-fill: #246f7e;
+}
+
+.route-node-processor .route-node-kind {
+    -fx-text-fill: #4166b3;
+}
+
+.route-node-transform .route-node-kind {
+    -fx-text-fill: #6651ad;
+}
+
+.route-node-routing .route-node-kind {
+    -fx-text-fill: #a04975;
+}
+
+.route-node-transport .route-node-kind {
+    -fx-text-fill: #267852;
+}
+
+.route-node-post-processor .route-node-kind {
+    -fx-text-fill: #69772f;
+}
+
+.route-callout-preview {
+    -fx-padding: 6 7 6 7;
+    -fx-background-color: rgba(255, 255, 255, 0.96);
+    -fx-background-radius: 5;
+    -fx-border-color: #b9c8dc;
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.16), 10, 0.12, 0, 3);
+}
+
+.route-callout-header {
+    -fx-alignment: center-left;
+}
+
+.route-callout-route {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172033;
+}
+
+.route-callout-listener {
+    -fx-font-size: 9px;
+    -fx-text-fill: #61708a;
+}
+
+.route-callout-action {
+    -fx-font-size: 9px;
+    -fx-padding: 2 6 2 6;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+
+.route-callout-counter {
+    -fx-font-size: 9px;
+    -fx-text-fill: #61708a;
+    -fx-alignment: center;
+    -fx-padding: 2 1 2 1;
+}
+
+.route-callout-graph {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 4;
+    -fx-border-color: #dde5f0;
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+}
+
+.route-callout-node {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 5;
+    -fx-border-color: #aebbd0;
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(30, 41, 59, 0.12), 6, 0.1, 0, 2);
+}
+
+.route-callout-node-listener {
+    -fx-border-color: #5e9fdf;
+}
+
+.route-callout-node-processor {
+    -fx-border-color: #9c7bd4;
+}
+
+.route-callout-node-routing {
+    -fx-border-color: #d18442;
+}
+
+.route-callout-node-transform {
+    -fx-border-color: #d86f9e;
+}
+
+.route-callout-node-transport {
+    -fx-border-color: #62a984;
+}
+
+.route-callout-node-post-processor {
+    -fx-border-color: #9aa25c;
+}
+
+.route-callout-node-label {
+    -fx-font-size: 8px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #223049;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+}
+
+.route-callout-node-text {
+    -fx-font-size: 8px;
+    -fx-font-weight: bold;
+    -fx-fill: #223049;
+}
+
+.route-callout-edge {
+    -fx-fill: null;
+    -fx-stroke: #8da0b8;
+    -fx-stroke-width: 3;
+    -fx-stroke-line-cap: round;
+}
+
+.route-callout-condition {
+    -fx-font-size: 8px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8a5a18;
+    -fx-background-color: #fff7d6;
+    -fx-background-radius: 8;
+    -fx-border-color: #d9a642;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-alignment: center;
+}
+
+.route-callout-empty {
+    -fx-font-size: 11px;
+    -fx-text-fill: #64748b;
+    -fx-alignment: center;
+}
+
+.route-callout-compact {
+    -fx-alignment: center;
+    -fx-padding: 16;
+}
+
+.route-callout-compact-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-fill: #223049;
+}
+
+.route-callout-compact-detail {
+    -fx-font-size: 11px;
+    -fx-fill: #64748b;
+}
+
+.documentation-node .default-node-border {
+    -fx-stroke: #b7a14a;
+    -fx-stroke-dash-array: 7 5;
+}
+
+.documentation-node .default-node-background {
+    -fx-fill: #fffdf3;
+}
+
+.documentation-text-content {
+    -fx-padding: 14 16 14 14;
+    -fx-font-size: 13px;
+    -fx-text-fill: #3f3a25;
+}
+
+.documentation-icon-content {
+    -fx-padding: 10;
+    -fx-alignment: center;
+}
+
+.route-connector-dot {
+    -fx-stroke: #6f8099;
+    -fx-stroke-type: inside;
+    -fx-stroke-width: 1.25;
+    -fx-fill: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.16), 5, 0.12, 0, 1);
+}
+
+.route-connector-output {
+    -fx-stroke: #526f9d;
+}
+
+.route-connector-input {
+    -fx-stroke: #7a8ca8;
+}
+
+.route-connector-dot:hover,
+.route-connector-dot-selected {
+    -fx-stroke: #2f80ed;
+    -fx-stroke-width: 1.8;
+    -fx-fill: #edf5ff;
+}
+
+.route-connector-stage-icon {
+    -fx-opacity: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.18), 5, 0.16, 0, 1);
+}
+
+.route-connector-stage-icon:hover,
+.route-connector-stage-icon.route-connector-dot-selected {
+    -fx-opacity: 1;
+    -fx-effect: dropshadow(gaussian, rgba(47, 128, 237, 0.35), 8, 0.22, 0, 2);
+}
+
+.route-connector-moving {
+    -fx-opacity: 1;
+    -fx-effect: dropshadow(gaussian, rgba(47, 128, 237, 0.55), 10, 0.3, 0, 2);
+}
+
+.route-connector-dot-allowed {
+    -fx-stroke: #34a853;
+    -fx-fill: #ecf7ef;
+}
+
+.route-connector-stage-icon.route-connector-dot-allowed {
+    -fx-opacity: 1;
+    -fx-effect: dropshadow(gaussian, rgba(52, 168, 83, 0.42), 9, 0.28, 0, 2);
+}
+
+.route-connector-dot-forbidden {
+    -fx-stroke: #d93025;
+    -fx-fill: #fff0ee;
+}
+
+.route-connector-stage-icon.route-connector-dot-forbidden {
+    -fx-opacity: 0.58;
+    -fx-effect: dropshadow(gaussian, rgba(217, 48, 37, 0.38), 7, 0.24, 0, 2);
+}
+
+.default-connection {
+    -fx-stroke-width: 3;
+    -fx-stroke: #526f9d;
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.18), 7, 0.1, 0, 1);
+}
+
+.default-connection-selected {
+    -fx-stroke-width: 4;
+    -fx-stroke: #2f80ed;
+    -fx-effect: dropshadow(gaussian, rgba(47, 128, 237, 0.35), 10, 0.18, 0, 1);
+}
+
+.default-connection-arrow {
+    -fx-fill: #526f9d;
+    -fx-stroke: #526f9d;
+    -fx-stroke-width: 3;
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.16), 5, 0.12, 0, 1);
+}
+
+.default-connection-arrow.default-connection-selected {
+    -fx-fill: #2f80ed;
+    -fx-stroke: #2f80ed;
+}
+
+.default-connection-condition-marker {
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.18), 6, 0.12, 0, 1);
+}
+
+.default-connection-testing-marker {
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.22), 7, 0.16, 0, 1);
+}
+
+.route-tail-spline {
+    -fx-stroke-width: 3;
+    -fx-stroke: #526f9d;
+    -fx-stroke-dash-array: 8 5;
+    -fx-stroke-dash-offset: 4;
+    -fx-stroke-line-cap: round;
+    -fx-fill: transparent;
+    -fx-opacity: 0.78;
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.16), 7, 0.1, 0, 1);
+}
+
+.route-tail-arrow {
+    -fx-fill: #526f9d;
+    -fx-stroke: #526f9d;
+    -fx-stroke-width: 1;
+    -fx-opacity: 0.86;
+}
+
+.route-tail-allowed .route-tail-spline {
+    -fx-stroke: #34a853;
+}
+
+.route-tail-allowed .route-tail-arrow {
+    -fx-fill: #34a853;
+    -fx-stroke: #34a853;
+}
+
+.route-tail-forbidden .route-tail-spline {
+    -fx-stroke: #d93025;
+}
+
+.route-tail-forbidden .route-tail-arrow {
+    -fx-fill: #d93025;
+    -fx-stroke: #d93025;
+}
+
+.default-connection-background {
+    -fx-stroke-width: 14;
+    -fx-stroke: transparent;
+}
+
+.default-connection-background-selected {
+    -fx-stroke-width: 18;
+    -fx-stroke: rgba(47, 128, 237, 0.08);
+}
+
+.default-connection-hover-effect {
+    -fx-stroke-width: 2;
+    -fx-stroke: #2f80ed;
+    -fx-stroke-dash-array: 8 5;
+    -fx-stroke-dash-offset: 4;
+    -fx-stroke-type: inside;
+    -fx-stroke-line-cap: butt;
+    -fx-fill: transparent;
+    -fx-opacity: 0.55;
+}
+
+.default-tail {
+    -fx-stroke: #2f80ed;
+}
+
+.default-tail-endpoint {
+    -fx-stroke: #2f80ed;
+    -inside-fill: #ffffff;
+    -outside-fill: #f5f7fb;
+}
+
+.default-joint:hover,
+.default-joint:selected:hover {
+    -fx-border-color: #7f91ac;
+    -fx-background-color: white;
+    -fx-opacity: 0.88;
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 68, 0.12), 8, 0.1, 0, 2);
+}
+
+.default-joint:pressed,
+.default-joint:selected,
+.default-joint:selected:pressed {
+    -fx-border-color: #2f80ed;
+    -fx-background-color: #eef5ff;
+    -fx-opacity: 0.95;
+}

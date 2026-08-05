@@ -1,0 +1,665 @@
+{
+  "batches": [
+    [
+      {
+        "ui_type": "AL3 Compression",
+        "slug": "AL3-Compression",
+        "class": "AL3CompressionProcessor"
+      },
+      {
+        "ui_type": "AL3 Decompression",
+        "slug": "AL3-Decompression",
+        "class": "AL3DecompressionProcessor"
+      },
+      {
+        "ui_type": "AL3 Delimiting",
+        "slug": "AL3-Delimiting",
+        "class": "AL3DelimitingProcessor"
+      },
+      {
+        "ui_type": "API XL",
+        "slug": "API-XL-Processor",
+        "class": "HttpXmlProcessor"
+      },
+      {
+        "ui_type": "AWS STS Role Token Retrieval",
+        "slug": "AWS-STS-Role-Token-Retrieval",
+        "class": "AwsSTSTokenRetrievalProcessor"
+      },
+      {
+        "ui_type": "AWS Secret Retrieval",
+        "slug": "AWS-Secret-Retrieval",
+        "class": "AwsSecretRetrievalProcessor"
+      },
+      {
+        "ui_type": "AWS Textract",
+        "slug": "AWS-Textract",
+        "class": "AwsTextractProcessor"
+      },
+      {
+        "ui_type": "AWS Transcribe",
+        "slug": "AWS-Transcribe",
+        "class": "AwsTranscribeProcessor"
+      },
+      {
+        "ui_type": "Ant Project Execution",
+        "slug": "Ant-Project-Execution",
+        "class": "AntProcessor"
+      },
+      {
+        "ui_type": "Attribute Assertion",
+        "slug": "Attribute-Assertion",
+        "class": "AttributeAssertionProcessor"
+      },
+      {
+        "ui_type": "Attribute Concatenation",
+        "slug": "Attribute-Concatenation",
+        "class": "AttributeConcatenationProcessor"
+      },
+      {
+        "ui_type": "Attribute Removal",
+        "slug": "Attribute-Removal",
+        "class": "AttributeRemovalProcessor"
+      },
+      {
+        "ui_type": "Attributes to XML Content",
+        "slug": "Attributes-to-XML-Content",
+        "class": "AttributesToXMLProcessor"
+      },
+      {
+        "ui_type": "Authentication",
+        "slug": "Authentication",
+        "class": "AuthenticationProcessor"
+      },
+      {
+        "ui_type": "Automatic Character Encoding",
+        "slug": "Automatic-Character-Encoding",
+        "class": "AutomaticEncodingProcessor"
+      },
+      {
+        "ui_type": "Azure Blob Storage",
+        "slug": "Azure-Blob-Storage",
+        "class": "AzureBlobStorageProcessor"
+      },
+      {
+        "ui_type": "Azure File Storage",
+        "slug": "Azure-File-Storage",
+        "class": "AzureFileStorageProcessor"
+      },
+      {
+        "ui_type": "Base64 (Input)",
+        "slug": "Base64-Input",
+        "class": "Base64InputProcessor"
+      },
+      {
+        "ui_type": "Base64 (Output)",
+        "slug": "Base64-Output",
+        "class": "Base64OutputProcessor"
+      },
+      {
+        "ui_type": "Blank XML Into Data",
+        "slug": "Blank-XML-Into-Data",
+        "class": "BlankXMLIntoDataProcessor"
+      },
+      {
+        "ui_type": "Byte Order Mark (BOM) Removal",
+        "slug": "BOM-Removal",
+        "class": "BOMRemovalProcessor"
+      },
+      {
+        "ui_type": "Call Route",
+        "slug": "Call-Route",
+        "class": "CallRouteProcessor"
+      },
+      {
+        "ui_type": "Character Encoding",
+        "slug": "Character-Encoding",
+        "class": "EncodingConversionProcessor"
+      },
+      {
+        "ui_type": "Command Line Data Escaping",
+        "slug": "Command-Line-Data-Escaping",
+        "class": "CommandLineEscapingProcessor"
+      },
+      {
+        "ui_type": "Command Line XML Generator",
+        "slug": "Command-Line-XML-Generator",
+        "class": "CommandLineXmlGeneratorProcessor"
+      },
+      {
+        "ui_type": "Compare to Reference XML File",
+        "slug": "Compare-to-Reference-XML-File",
+        "class": "XMLDifferenceProcessor"
+      }
+    ],
+    [
+      {
+        "ui_type": "Compression (ZIP)",
+        "slug": "Compression-ZIP",
+        "class": "ZipProcessor"
+      },
+      {
+        "ui_type": "Content Wrapping",
+        "slug": "Content-Wrapping",
+        "class": "ContentWrappingProcessor"
+      },
+      {
+        "ui_type": "Counter",
+        "slug": "Counter",
+        "class": "CounterProcessor"
+      },
+      {
+        "ui_type": "DICOM Operation",
+        "slug": "DICOM-Operation",
+        "class": "DICOMOperationProcessor"
+      },
+      {
+        "ui_type": "DOC Text Extractor",
+        "slug": "DOC-Text-Extractor",
+        "class": "DOCToTextProcessor"
+      },
+      {
+        "ui_type": "Database Metadata Listing",
+        "slug": "Database-Metadata-Listing",
+        "class": "DatabaseMetadataListingProcessor"
+      },
+      {
+        "ui_type": "Database Query Processor",
+        "slug": "Database-Query-Processor",
+        "class": "DatabaseQueryProcessor"
+      },
+      {
+        "ui_type": "Debug Processor",
+        "slug": "Debug-Processor",
+        "class": "DebugProcessor"
+      },
+      {
+        "ui_type": "Decompression (ZIP)",
+        "slug": "Decompression-ZIP",
+        "class": "UnzipProcessor"
+      },
+      {
+        "ui_type": "Directory Concatenation",
+        "slug": "Directory-Concatenation",
+        "class": "DirectoryConcatenationProcessor"
+      },
+      {
+        "ui_type": "Directory Listing",
+        "slug": "Directory-Listing",
+        "class": "DirectoryListingProcessor"
+      },
+      {
+        "ui_type": "Duplication Check",
+        "slug": "Duplication-Check",
+        "class": "DuplicationCheckProcessor"
+      },
+      {
+        "ui_type": "EBCDIC (Input)",
+        "slug": "EBCDIC-Input",
+        "class": "EbcdicInputProcessor"
+      },
+      {
+        "ui_type": "EBCDIC (Output)",
+        "slug": "EBCDIC-Output",
+        "class": "EbcdicOutputProcessor"
+      },
+      {
+        "ui_type": "EDI 999 Generation",
+        "slug": "EDI-999-Generation",
+        "class": "Edi999GenerationProcessor"
+      },
+      {
+        "ui_type": "EDI Validation",
+        "slug": "EDI-Validation",
+        "class": "EdiValidationProcessor"
+      },
+      {
+        "ui_type": "EDI to Key Values",
+        "slug": "EDI-to-Key-Values",
+        "class": "EDIKeyValueProcessor"
+      },
+      {
+        "ui_type": "Email Operation",
+        "slug": "Email-Operation",
+        "class": "EmailOperationProcessor"
+      },
+      {
+        "ui_type": "End of Line Conversion",
+        "slug": "End-of-Line-Conversion",
+        "class": "EOLProcessor"
+      },
+      {
+        "ui_type": "Excel Sheet Converter",
+        "slug": "Excel-Sheet-Converter",
+        "class": "ExcelSheetProcessor"
+      },
+      {
+        "ui_type": "Exception Thrower",
+        "slug": "Exception-Thrower",
+        "class": "ExceptionThrowerProcessor"
+      },
+      {
+        "ui_type": "Execute Command Line",
+        "slug": "Execute-Command-Line",
+        "class": "ExecuteCommandProcessor"
+      },
+      {
+        "ui_type": "Execute XQuery",
+        "slug": "Execute-XQuery",
+        "class": "XQueryProcessor"
+      },
+      {
+        "ui_type": "FOP Processor",
+        "slug": "FOP-Processor",
+        "class": "XMLToPDFProcessor"
+      },
+      {
+        "ui_type": "File Deletion",
+        "slug": "File-Deletion",
+        "class": "FileDeletionProcessor"
+      },
+      {
+        "ui_type": "File Initialization Processor",
+        "slug": "File-Initialization",
+        "class": "FileAppendingInitializationProcessor"
+      }
+    ],
+    [
+      {
+        "ui_type": "File Operation",
+        "slug": "File-Operation",
+        "class": "FileOperationProcessor"
+      },
+      {
+        "ui_type": "File Time Setter",
+        "slug": "File-Time-Setter",
+        "class": "FileTimeSetterProcessor"
+      },
+      {
+        "ui_type": "GZIP Compression",
+        "slug": "GZIP-Compression",
+        "class": "GZIPCompressionProcessor"
+      },
+      {
+        "ui_type": "GZIP Decompression",
+        "slug": "GZIP-Decompression",
+        "class": "GZIPDecompressionProcessor"
+      },
+      {
+        "ui_type": "HL7 Identification",
+        "slug": "HL7-Identification",
+        "class": "HL7IdentificationProcessor"
+      },
+      {
+        "ui_type": "Hex (Output)",
+        "slug": "Hex-Output",
+        "class": "HexadecimalOutputProcessor"
+      },
+      {
+        "ui_type": "HttpResponse to Stored Headers",
+        "slug": "HttpResponse-to-Stored-Headers",
+        "class": "HttpResponseToStoredHeadersProcessor"
+      },
+      {
+        "ui_type": "JDBC Lookup Context Manager",
+        "slug": "JDBC-Lookup-Context-Manager",
+        "class": "JDBCLookupContextProcessor"
+      },
+      {
+        "ui_type": "JSON Formatting",
+        "slug": "JSON-Formatting",
+        "class": "JSONFormattingProcessor"
+      },
+      {
+        "ui_type": "JSON Web Token Generator",
+        "slug": "JSON-Web-Token-Generator",
+        "class": "JWTGeneratorProcessor"
+      },
+      {
+        "ui_type": "JSON Web Token Validation",
+        "slug": "JSON-Web-Token-Validation",
+        "class": "OAuth2JWTValidationProcessor"
+      },
+      {
+        "ui_type": "Jasper Reports",
+        "slug": "Jasper-Reports",
+        "class": "JasperReportsProcessor"
+      },
+      {
+        "ui_type": "Java Objects (Input)",
+        "slug": "Java-Objects-Input",
+        "class": "JavaObjectInputProcessor"
+      },
+      {
+        "ui_type": "Java Objects (Output)",
+        "slug": "Java-Objects-Output",
+        "class": "JavaObjectOutputProcessor"
+      },
+      {
+        "ui_type": "LLM XL",
+        "slug": "LLM-XL",
+        "class": "LLMXLProcessor"
+      },
+      {
+        "ui_type": "Listener Trigger",
+        "slug": "Listener-Trigger",
+        "class": "ListenerTriggeringProcessor"
+      },
+      {
+        "ui_type": "Log Message",
+        "slug": "Log-Message",
+        "class": "LogMessageProcessor"
+      },
+      {
+        "ui_type": "MD5 Hashing",
+        "slug": "MD5-Hashing",
+        "class": "MD5HashingProcessor"
+      },
+      {
+        "ui_type": "MIME Attachments Input",
+        "slug": "MIME-Attachments-Input",
+        "class": "AttachmentInputProcessor"
+      },
+      {
+        "ui_type": "MIME Attachments Output",
+        "slug": "MIME-Attachments-Output",
+        "class": "AttachmentOutputProcessor"
+      },
+      {
+        "ui_type": "MIME Configured Input",
+        "slug": "MIME-Configured-Input",
+        "class": "MimeInputProcessor"
+      },
+      {
+        "ui_type": "MIME Configured Output",
+        "slug": "MIME-Configured-Output",
+        "class": "MimeOutputProcessor"
+      },
+      {
+        "ui_type": "MTOM Input",
+        "slug": "MTOM-Input",
+        "class": "MTOMInputProcessor"
+      },
+      {
+        "ui_type": "MTOM Output",
+        "slug": "MTOM-Output",
+        "class": "MTOMOutputProcessor"
+      },
+      {
+        "ui_type": "Multipage TIFF to XML",
+        "slug": "Multipage-TIFF-to-XML",
+        "class": "MultipageTIFFProcessor"
+      },
+      {
+        "ui_type": "Namespace XML",
+        "slug": "Namespace-XML",
+        "class": "NamespaceOutputProcessor"
+      }
+    ],
+    [
+      {
+        "ui_type": "OGNL Joining Processor",
+        "slug": "OGNL-Joining",
+        "class": "OGNLJoiningProcessor"
+      },
+      {
+        "ui_type": "OpenAI",
+        "slug": "OpenAI",
+        "class": "OpenAIProcessor"
+      },
+      {
+        "ui_type": "PDF Filling",
+        "slug": "PDF-Filling",
+        "class": "FillPDFProcessor"
+      },
+      {
+        "ui_type": "PDF Flatten Processor",
+        "slug": "PDF-Flatten",
+        "class": "PDFFlattenProcessor"
+      },
+      {
+        "ui_type": "PDF Merge Processor",
+        "slug": "PDF-Merge",
+        "class": "PDFMergeProcessor"
+      },
+      {
+        "ui_type": "PDF Text Extractor",
+        "slug": "PDF-Text-Extractor",
+        "class": "PDFToTextProcessor"
+      },
+      {
+        "ui_type": "PDF To XML",
+        "slug": "PDF-To-XML",
+        "class": "PDFToXMLProcessor"
+      },
+      {
+        "ui_type": "Pause Transaction",
+        "slug": "Pause-Transaction",
+        "class": "PauseProcessor"
+      },
+      {
+        "ui_type": "Peek",
+        "slug": "Peek",
+        "class": "PeekProcessor"
+      },
+      {
+        "ui_type": "PostgreSQL Copy",
+        "slug": "PostgreSQL-Copy",
+        "class": "PostgresCopyProcessor"
+      },
+      {
+        "ui_type": "Properties to Attributes",
+        "slug": "Properties-to-Attributes",
+        "class": "PropertiesToAttributesProcessor"
+      },
+      {
+        "ui_type": "RTF Text Extractor",
+        "slug": "RTF-Text-Extractor",
+        "class": "RTFToTextProcessor"
+      },
+      {
+        "ui_type": "RabbitMQ Response",
+        "slug": "RabbitMQ-Response",
+        "class": "RabbitMQResponseCodeProcessor"
+      },
+      {
+        "ui_type": "Read/Write Attributes",
+        "slug": "Read-Write-Attributes",
+        "class": "ReadWriteAttributeProcessor"
+      },
+      {
+        "ui_type": "Record Extension",
+        "slug": "Record-Extension",
+        "class": "RecordExtenderProcessor"
+      },
+      {
+        "ui_type": "Regular Expression (RegEx)",
+        "slug": "Regular-Expression-RegEx",
+        "class": "RegExProcessor"
+      },
+      {
+        "ui_type": "SHA1 Hashing",
+        "slug": "SHA1-Hashing",
+        "class": "SHA1HashingProcessor"
+      },
+      {
+        "ui_type": "SOAP Attachment",
+        "slug": "SOAP-Attachment",
+        "class": "SOAPAttachmentProcessor"
+      },
+      {
+        "ui_type": "SOAP MTOM Unwrap Processor",
+        "slug": "SOAP-MTOM-Unwrap",
+        "class": "SoapMTOMUnwrapProcessor"
+      },
+      {
+        "ui_type": "SOAP Unwrap",
+        "slug": "SOAP-Unwrap",
+        "class": "SOAPUnwrapProcessor"
+      },
+      {
+        "ui_type": "SOAP Wrap",
+        "slug": "SOAP-Wrap",
+        "class": "SOAPWrapProcessor"
+      },
+      {
+        "ui_type": "Schema Validation",
+        "slug": "Schema-Validation",
+        "class": "SchemaValidationProcessor"
+      },
+      {
+        "ui_type": "Skip SNIP Validation Rules",
+        "slug": "Skip-SNIP-Validation-Rules",
+        "class": "SkipSNIPValidationResultProcessor"
+      },
+      {
+        "ui_type": "Splunk Event Logging",
+        "slug": "Splunk-Event-Logging",
+        "class": "SplunkLogEventProcessor"
+      },
+      {
+        "ui_type": "Static Attribute Map",
+        "slug": "Static-Attribute-Map",
+        "class": "StaticAttributeMapProcessor"
+      },
+      {
+        "ui_type": "Store Attribute",
+        "slug": "Store-Attribute",
+        "class": "StoreAttributeProcessor"
+      }
+    ],
+    [
+      {
+        "ui_type": "Stream Normalizer",
+        "slug": "Stream-Normalizer",
+        "class": "StreamNormalizerProcessor"
+      },
+      {
+        "ui_type": "Synchronous Response",
+        "slug": "Synchronous-Response",
+        "class": "SynchronousResponseProcessor"
+      },
+      {
+        "ui_type": "TAR Compression",
+        "slug": "TAR-Compression",
+        "class": "TARCompressionProcessor"
+      },
+      {
+        "ui_type": "TAR Decompression",
+        "slug": "TAR-Decompression",
+        "class": "TARDecompressionProcessor"
+      },
+      {
+        "ui_type": "Text RegEx Processor",
+        "slug": "Text-RegEx",
+        "class": "TextRegExProcessor"
+      },
+      {
+        "ui_type": "Throttling Response",
+        "slug": "Throttling-Response",
+        "class": "ThrottlingResponseProcessor"
+      },
+      {
+        "ui_type": "Token Introspection Validation",
+        "slug": "Token-Introspection-Validation",
+        "class": "OAuth2TokenIntrospectionProcessor"
+      },
+      {
+        "ui_type": "Transaction Audit",
+        "slug": "Transaction-Audit",
+        "class": "FileLoggingProcessor"
+      },
+      {
+        "ui_type": "Transaction Data Population",
+        "slug": "Transaction-Data-Population",
+        "class": "TransactionDataPopulationProcessor"
+      },
+      {
+        "ui_type": "Transaction Database Insertion",
+        "slug": "Transaction-Database-Insertion",
+        "class": "DatabaseInsertionProcessor"
+      },
+      {
+        "ui_type": "Transformation Service Processor",
+        "slug": "Transformation-Service",
+        "class": "TransformationServiceProcessor"
+      },
+      {
+        "ui_type": "URL Decoder",
+        "slug": "URL-Decoder",
+        "class": "URLDecoderProcessor"
+      },
+      {
+        "ui_type": "UTF16 Decoding",
+        "slug": "UTF16-Decoding",
+        "class": "UTF16DecodingProcessor"
+      },
+      {
+        "ui_type": "Validation",
+        "slug": "Validation",
+        "class": "ValidationProcessor"
+      },
+      {
+        "ui_type": "VistA RPC Processor",
+        "slug": "VistA-RPC-Processor",
+        "class": "VistaRpcProcessor"
+      },
+      {
+        "ui_type": "XML Formatting",
+        "slug": "XML-Formatting",
+        "class": "XMLFormattingProcessor"
+      },
+      {
+        "ui_type": "XML Normalization",
+        "slug": "XML-Normalization",
+        "class": "XMLNormalizationProcessor"
+      },
+      {
+        "ui_type": "XML Wrap",
+        "slug": "XML-Wrap",
+        "class": "XMLWrapProcessor"
+      },
+      {
+        "ui_type": "XPath (Un)Escaping",
+        "slug": "XPath-UnEscaping",
+        "class": "XPathEscapingProcessor"
+      },
+      {
+        "ui_type": "XPath Encoding",
+        "slug": "XPath-Encoding",
+        "class": "XPathEncodingProcessor"
+      },
+      {
+        "ui_type": "XPath Insertion",
+        "slug": "XPath-Insertion",
+        "class": "XPathInsertionProcessor"
+      },
+      {
+        "ui_type": "XPath Value Retrieval",
+        "slug": "XPath-Value-Retrieval",
+        "class": "XPathValueProcessor"
+      },
+      {
+        "ui_type": "ZIP Archive Compression",
+        "slug": "ZIP-Archive-Compression",
+        "class": "ZIPArchiveCompressionProcessor"
+      },
+      {
+        "ui_type": "ZIP Archive Decompression",
+        "slug": "ZIP-Archive-Decompression",
+        "class": "ZIPArchiveDecompressionProcessor"
+      },
+      {
+        "ui_type": "ZIP Decompress To Directory",
+        "slug": "ZIP-Decompress-To-Directory",
+        "class": "ZIPArchiveDecompressToDirProcessor"
+      },
+      {
+        "ui_type": "eForms Filling Processor",
+        "slug": "eForms-Filling",
+        "class": "EFormsFillingProcessor"
+      }
+    ]
+  ],
+  "missing_count": 130
+}

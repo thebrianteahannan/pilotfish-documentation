@@ -16,6 +16,8 @@ Documents/
   Transports/
     XCS/
     <WARVERSION>/
+  Routing/
+    <WARVERSION>/   # Conditional Node Router, etc.
 ```
 
 New module PDFs should be written into the matching folder.
